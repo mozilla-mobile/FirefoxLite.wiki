@@ -29,10 +29,10 @@ Welcome to the Zerda wiki!
 ### No P0/P1 issues
 * P0: Crashes, hangs, Show-stoppers, testing blockers, 
 * P1: functionality failure, major Web compatibility issue
-### MTBF (Mean time between failure)
+### MTBF (Mean time between failure) (subject to change)
 * 1 crash within 200hrs
 * Better than UC Browser
-### Performance
+### Performance (subject to change)
 * Better than UC Browser, Chrome
 * App launch time
 * Average page loading time
