@@ -22,7 +22,7 @@ Welcome to the Zerda wiki!
 
 ## Triage 
 * Meeting : 30mins, weekly at Thu right after stand-up.
-* Nomination by adding bugs to the zerda bug triage project
+* Nomination by adding bugs to the zerda [bug triage project](https://github.com/mozilla-tw/Zerda/projects/2)
 * Anyone can nominate bugs to the list and we’ll go through the list every Thursday
 * PM makes final arbitration in case of disagreement
 ## Release Criteria
