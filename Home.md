@@ -10,6 +10,7 @@ Welcome to the Zerda wiki!
 ### P1 (Fix in the current release)
 * Major functional issues those in which a large number of users will be impacted, or a smaller number of users will be significantly impacted
 * Major identifiable web compatibility issue
+* Major identifiable performance issue
 * Major identifiable regressions
 * Non-localizable strings
 * Sec-high, Sec-critical security bugs
