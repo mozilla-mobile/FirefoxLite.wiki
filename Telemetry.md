@@ -1,0 +1,196 @@
+For clients that have "send anonymous usage data" enabled Focus sends a "core" ping and an "event" ping to Mozilla's telemetry service. Sending telemetry can be disabled in the app's settings. Builds of "Firefox Rocket" have telemetry enabled by default ("opt-out").
+
+# Core ping
+
+Firefox Rocket creates and tries to send a "core" ping whenever the app goes to the background. This core ping uses the same format as Firefox for Android and is [documented on readthedocs.io](https://gecko.readthedocs.io/en/latest/toolkit/components/telemetry/telemetry/data/core-ping.html).
+
+# Event ping
+
+In addition to the core ping an event ping for UI telemetry is generated and sent as soon as the app is sent to the background.
+
+## Settings
+
+As part of the event ping the most recent state of the user's setting is sent (default values in **bold**):
+
+| Setting                  | Key                             | Value
+|--------------------------|---------------------------------|----------------------
+| Locale override          | pref_locale                     | **empty string**/`locale-code`(*)
+| Default Search engine    | pref_search_engine              | Search engine name
+| Clear Browsing Data      | pref_clear_browsing_data        | pref_clear_browsing_history,pref_clear_form_history,pref_clear_cookies,pref_clear_cookies
+| Save downloads to        | pref_save_downloads_to          | **pref_saving_path_sd_card**/pref_saving_path_internal_storage
+| Default browser          | pref_default_browser            | true/**false**
+
+(*) An **empty string** value indicates "System Default" locale is selected.
+
+## Events
+
+The event ping contains a list of events ([see event format on readthedocs.io](http://gecko.readthedocs.io/en/latest/toolkit/components/telemetry/telemetry/collection/events.html)) for the following actions:
+
+### Sessions
+
+| Event                                    | category | method     | object | value  |
+|------------------------------------------|----------|------------|--------|--------|
+| Start session (App is in the foreground) | action   | foreground | app    |        |
+| Stop session (App is in the background)  | action   | background | app    |        |
+
+### Browsing
+
+| Event                            | category | method                |       object      |    value    |
+|----------------------------------|----------|-----------------------|-------------------|-------------|
+| Click on mini URL Bar            | action   | show                  | search_bar        | mini_urlbar |
+| Open Link                        | action   | open                  | search_bar        | link        |
+| Search bar submit                | action   | type_query            | search_bar        |             |
+| Tap search suggestion            | action   | select_query          | search_bar        |             |
+| Search suggestion long click     | action   | long_press            | search_suggestion |             |
+| Clear text                       | action   | clear                 | search_bar        |             |
+| Long press on web content        | action   | long_press            | browser           |             |
+| Geolocation permission requested | action   | permission            | browser           | geolocation |
+| Media playing enter full screen  | action   | fullscreen            | browser           | enter       |
+| Media playing exit full screen   | action   | fullscreen            | browser           | exit        |
+| Open file chooser                | action   | permission            | browser           | file        |
+| Video permission requested       | action   | permission            | browser           | video       |
+| Audio permission requested       | action   | permission            | browser           | audio       |
+
+
+### Home Panel
+
+| Event           | category | method  |   object   |    value    |   extra    |
+|-----------------|----------|---------|------------|-------------|------------|
+| Top Site        | action   | open    | home       | link        | on:[index] |
+| Search          | action   | show    | search_bar | search_box  |            |
+| Menu            | action   | show    | menu       | home        |            |
+| Remove top site | action   | remove  | site       | home        |            |
+
+
+### Menu
+
+| Event                          | category | method   | object  | value       | extra          |
+|--------------------------------|----------|----------|---------|-------------|----------------|
+| Show download panel            | action   | click    | menu    | download    |                |
+| Show history panel             | action   | click    | menu    | history     |                |
+| Show screenshot panel          | action   | click    | menu    | capture     |                |
+| Enable/Disable speed mode      | action   | click    | menu    | turbo       | to: true/false |
+| Enable/Disable image blocking  | action   | click    | menu    | block_image |                |
+| Click to clear cache files     | action   | click    | menu    | clear_cache |                |
+| Click to enter Settings        | action   | click    | menu    | settings    |                |
+| Forward page browsing          | action   | click    | toolbar | forward     |                |
+| Reload page browsing           | action   | click    | toolbar | reload      |                |
+| Share URL with third-party app | action   | click    | toolbar | link        |                |
+| Take current page screenshot   | action   | click    | toolbar | capture     |                |
+
+
+### Bottom Bar
+
+| Event         | category | method | object     | value      | extra          |
+|---------------|----------|--------|------------|------------|----------------|
+| Home button   | action   | show   | toolbar    | home       |                |
+| Search button | action   | show   | search_bar | search_btn |                |
+| Menu button   | action   | show   | menu       | toolbar    |                |
+
+
+### Download Panel
+
+| Event                             | category | method | object | value    | extra          |
+|-----------------------------------|----------|--------|--------|----------|----------------|
+| Show download panel               | action   | click  | panel  | download |                |
+| Open file                         | action   | open   | panel  | file     |                |
+| Menu                              | action   | show   | menu   | file     |                |
+| Remove from list                  | action   | remove | panel  | file     |                |
+| Delete file                       | action   | delete | panel  | file     |                |
+| Cancel                            | action   |        |        |          |                |
+| Open file from Snackbar           | action   |        |        |          | extra          |
+| Cancel download from notification | action   |        |        |          |                |
+
+
+### History Panel
+
+| Event                  | category | method | object | value   |
+|------------------------|----------|--------|--------|---------|
+| Show history panel     | action   | click  | panel  | history |
+| Open link              | action   | open   | panel  | link    |
+| Menu                   | action   | show   | menu   | history |
+| Delete history         | action   | remove | panel  | history |
+| Clear browsing history | action   | clear  | panel  | history |
+
+
+### Screenshot Panel
+
+| Event                          | category | method | object  | value   | extra          |
+|--------------------------------|----------|--------|---------|---------|----------------|
+| Show screenshot panel          | action   | click  | panel   | capture |                |
+| Open file                      | action   | open   | panel   | image   |                |
+| Share screenshot from Snackbar | action   | share  | capture | image   | snackbar: true |
+
+
+### Screenshot Viewer
+
+| Event             | category | method | object  | value | extra               |
+|-------------------|----------|--------|---------|-------|---------------------|
+| Open link         | action   | click  | capture | link  |                     |
+| Edit screenshot   | action   | edit   | capture | image | success: true/false |
+| Share screenshot  | action   | share  | capture | image | snackbar: false     |
+| Info screenshot   | action   | show   | capture | info  |                     |
+| Delete screenshot | action   | delete | capture | image |                     |
+
+
+### Context Menu
+
+| Event                                    | category | method      | object               | value        |
+|------------------------------------------|----------|-------------|----------------------|--------------|
+| Context menu dismissed without selection | action   | cancel      | browser_contextmenu  |              |
+| Share Link menu item selected            | action   | share       | browser_contextmenu  | link         |
+| Copy link menu item selected             | action   | copy        | browser_contextmenu  | link         |
+| Share Image menu item selected           | action   | share       | browser_contextmenu  | image        |
+| Copy Image menu item selected            | action   | copy        | browser_contextmenu  | image        |
+| Save Image menu item selected            | action   | save        | browser_contextmenu  | image        |
+
+
+### Settings
+
+| Event                     | category | method   | object     | value        | extras              |
+|---------------------------|----------|----------|------------|--------------|---------------------|
+| Setting changed           | action   | change   | settings   | <key>        | `{ "to": <value> }` |             
+
+
+### Firstrun
+
+| Event                               | category | method   | object   | value  | extras                   |
+|-------------------------------------|----------|----------|----------|--------|--------------------------|
+| Finish first run page with duration | action   | show     | firstrun | finish | on: [timeInMilliSeconds] |
+| Change turbo mode value             | action   | change   | firstrun | turbo  |                          |
+
+
+### Custom Tabs
+
+| Event                     | category | method            | object               | value      | extras     |
+|---------------------------|----------|-------------------|----------------------|------------|------------|
+| Custom tab opened         | action   | intent_custom_tab | app                  |            | `options`* |
+| "Close" button clicked    | action   | click             | custom_tab_close_bu  |            | `tabs`*    |
+| "Action" button clicked   | action   | click             | custom_tab_action_bu |            |            |
+| Custom menu item selected | action   | open              | menu                 | custom_tab |            |
+
+
+<!--
+### Share to Focus Event
+
+| Event                                       | category | method   | object              | value           |
+|---------------------------------------------|----------|----------|---------------------|-----------------|
+| Shared URL to Focus                         | action   | share_intent  | app            | url             |
+| Shared Search Terms to Focus                | action   | share_intent  | app            | search          |
+-->
+
+## Limits
+
+* An event ping will contain up to but no more than 500 events
+* No more than 40 pings per type (core/event) are stored on disk for upload at a later time
+* No more than 100 pings are sent per day
+
+# Implementation notes
+
+* Event pings are generated (and stored on disk) whenever the onStop() callback of the main activity is triggered. This happens whenever the main screen of the app is no longer visible (The app is in the background or another screen is displayed on top of the app).
+
+* Whenever we are storing pings we are also scheduling an upload. We are using Android’s JobScheduler API for that. This allows the system to run the background task whenever it is convenient and certain criterias are met. The only criteria we are specifying is that we require an active network connection. In most cases this job is executed immediately after the app is in the background.
+
+* Whenever an upload fails we are scheduling a retry. The first retry will happen after 30 seconds (or later if there’s no active network connection at this time). For further retries a exponential backoff policy is used: [30 seconds] * 2 ^ (num_failures - 1)
+
+* An earlier retry of the upload can happen whenever the app is coming to the foreground and sent to the background again (the previous scheduled job is reset and we are starting all over again).
