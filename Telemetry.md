@@ -81,25 +81,25 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 ### Bottom Bar
 
-| Event         | category | method | object     | value      | extra          |
-|---------------|----------|--------|------------|------------|----------------|
-| Home button   | action   | show   | toolbar    | home       |                |
-| Search button | action   | show   | search_bar | search_btn |                |
-| Menu button   | action   | show   | menu       | toolbar    |                |
+| Event         | category | method | object     | value      |
+|---------------|----------|--------|------------|------------|
+| Home button   | action   | show   | toolbar    | home       |
+| Search button | action   | show   | search_bar | search_btn |
+| Menu button   | action   | show   | menu       | toolbar    |
 
 
 ### Download Panel
 
-| Event                             | category | method | object | value    | extra          |
-|-----------------------------------|----------|--------|--------|----------|----------------|
-| Show download panel               | action   | click  | panel  | download |                |
-| Open file                         | action   | open   | panel  | file     |                |
-| Menu                              | action   | show   | menu   | file     |                |
-| Remove from list                  | action   | remove | panel  | file     |                |
-| Delete file                       | action   | delete | panel  | file     |                |
-| Cancel                            | action   |        |        |          |                |
-| Open file from Snackbar           | action   |        |        |          | extra          |
-| Cancel download from notification | action   |        |        |          |                |
+| Event                             | category | method | object       | value    | extra          |
+|-----------------------------------|----------|--------|--------------|----------|----------------|
+| Show download panel               | action   | click  | panel        | download |                |
+| Open file                         | action   | open   | panel        | file     |                |
+| Menu                              | action   | show   | menu         | file     |                |
+| Remove from list                  | action   | remove | panel        | file     |                |
+| Delete file                       | action   | delete | panel        | file     |                |
+| Cancel                            | action   | cancel | panel        | download |                |
+| Open file from Snackbar           | action   | open   | panel        | file     | snackbar: true |
+| Cancel download from notification | action   | cancel | notification | download |                |
 
 
 ### History Panel
@@ -147,9 +147,9 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 ### Settings
 
-| Event                     | category | method   | object     | value        | extras              |
-|---------------------------|----------|----------|------------|--------------|---------------------|
-| Setting changed           | action   | change   | settings   | <key>        | `{ "to": <value> }` |             
+| Event                     | category | method   | object     | value   | extras              |
+|---------------------------|----------|----------|------------|---------|---------------------|
+| Setting changed           | action   | change   | settings   | < key > | `{ "to": <value> }` |
 
 
 ### Firstrun
