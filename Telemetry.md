@@ -16,9 +16,9 @@ As part of the event ping the most recent state of the user's setting is sent (d
 |--------------------------|---------------------------------|----------------------
 | Locale override          | pref_locale                     | **empty string**/`locale-code`(*)
 | Default Search engine    | pref_search_engine              | Search engine name
-| Clear Browsing Data      | pref_clear_browsing_data        | pref_clear_browsing_history,pref_clear_form_history,pref_clear_cookies,pref_clear_cookies
-| Save downloads to        | pref_save_downloads_to          | **pref_saving_path_sd_card**/pref_saving_path_internal_storage
-| Default browser          | pref_default_browser            | true/**false**
+| Clear Browsing Data      | pref_clear_browsing_data        | **pref_clear_browsing_history**, **pref_clear_form_history**, **pref_clear_cookies**, **pref_clear_cookies**
+| Save downloads to        | pref_save_downloads_to          | **pref_saving_path_sd_card** / pref_saving_path_internal_storage
+| Default browser          | pref_default_browser            | true / **false**
 
 (*) An **empty string** value indicates "System Default" locale is selected.
 
@@ -158,16 +158,6 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 |-------------------------------------|----------|----------|----------|--------|--------------------------|
 | Finish first run page with duration | action   | show     | firstrun | finish | on: [timeInMilliSeconds] |
 | Change turbo mode value             | action   | change   | firstrun | turbo  |                          |
-
-
-### Custom Tabs
-
-| Event                     | category | method            | object               | value      | extras     |
-|---------------------------|----------|-------------------|----------------------|------------|------------|
-| Custom tab opened         | action   | intent_custom_tab | app                  |            | `options`* |
-| "Close" button clicked    | action   | click             | custom_tab_close_bu  |            | `tabs`*    |
-| "Action" button clicked   | action   | click             | custom_tab_action_bu |            |            |
-| Custom menu item selected | action   | open              | menu                 | custom_tab |            |
 
 
 <!--
