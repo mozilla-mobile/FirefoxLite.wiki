@@ -2,11 +2,16 @@ For clients that have "send anonymous usage data" enabled Focus sends a "core" p
 
 # Core ping
 
-Firefox Rocket creates and tries to send a "core" ping whenever the app goes to the background. This core ping uses the same format as Firefox for Android and is [documented on readthedocs.io](https://gecko.readthedocs.io/en/latest/toolkit/components/telemetry/telemetry/data/core-ping.html).
+Firefox Rocket creates and tries to send a "core" ping whenever the app goes to the background. This core ping uses the same format as Firefox for Android and is [documented on readthedocs.io](https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/data/core-ping.html).
 
 # Event ping
 
-In addition to the core ping an event ping for UI telemetry is generated and sent as soon as the app is sent to the background.
+In addition to the core ping an event ping for UI telemetry is generated and sent as soon as the app is sent to the background. All the telemetry mechanism is leverage from the library [telemetry-android](https://github.com/mozilla-mobile/telemetry-android) which is also been used in [Firefox Focus for Android](https://github.com/mozilla-mobile/focus-android).
+
+# Install campaign tracking
+
+We use [Adjust SDK](https://github.com/adjust/android_sdk) to evaluate the effectiveness of our campaign channel. What data is has been collected is described [here](https://firefox-source-docs.mozilla.org/mobile/android/fennec/adjust.html)
+
 
 ## Settings
 
@@ -15,7 +20,7 @@ As part of the event ping the most recent state of the user's setting is sent (d
 | Setting                  | Key                             | Value
 |--------------------------|---------------------------------|----------------------
 | Locale override          | pref_locale                     | **empty string**/`locale-code`(*)
-| Default Search engine    | pref_search_engine              | Search engine name
+| Default Search engine    | pref_search_engine              | [Search engine name](https://github.com/mozilla-tw/Zerda/blob/master/app/src/main/assets/search/search_configuration.json)
 | Clear Browsing Data      | pref_clear_browsing_data        | **pref_clear_browsing_history**, **pref_clear_form_history**, **pref_clear_cookies**, **pref_clear_cookies**
 | Save downloads to        | pref_save_downloads_to          | **pref_saving_path_sd_card** / pref_saving_path_internal_storage
 | Default browser          | pref_default_browser            | true / **false**
@@ -24,7 +29,7 @@ As part of the event ping the most recent state of the user's setting is sent (d
 
 ## Events
 
-The event ping contains a list of events ([see event format on readthedocs.io](http://gecko.readthedocs.io/en/latest/toolkit/components/telemetry/telemetry/collection/events.html)) for the following actions:
+The event ping contains a list of events ([see event format on readthedocs.io](https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/collection/events.html)) for the following actions:
 
 ### Sessions
 
@@ -70,7 +75,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Show history panel             | action   | click    | menu    | history     |                |
 | Show screenshot panel          | action   | click    | menu    | capture     |                |
 | Enable/Disable speed mode      | action   | click    | menu    | turbo       | to: true/false |
-| Enable/Disable image blocking  | action   | click    | menu    | block_image |                |
+| Enable/Disable image blocking  | action   | click    | menu    | block_image | to: true/false |
 | Click to clear cache files     | action   | click    | menu    | clear_cache |                |
 | Click to enter Settings        | action   | click    | menu    | settings    |                |
 | Forward page browsing          | action   | click    | toolbar | forward     |                |
