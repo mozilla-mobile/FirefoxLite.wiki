@@ -162,7 +162,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Event                               | category | method   | object   | value  | extras                   |
 |-------------------------------------|----------|----------|----------|--------|--------------------------|
 | Finish first run page with duration | action   | show     | firstrun | finish | on: [timeInMilliSeconds] |
-| Change turbo mode value             | action   | change   | firstrun | turbo  |                          |
+| Change turbo mode value             | action   | change   | firstrun | turbo  | to: true/false           |
 
 
 <!--
