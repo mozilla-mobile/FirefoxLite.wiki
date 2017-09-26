@@ -2,7 +2,7 @@ For clients that have "send anonymous usage data" enabled Focus sends a "core" p
 
 # Core ping
 
-Firefox Rocket creates and tries to send a "core" ping whenever the app goes to the background. This core ping uses the same format as Firefox for Android and is [documented on readthedocs.io](https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/data/core-ping.html).
+Firefox Rocket creates and tries to send a "core" ping whenever the app goes to the background. This core ping uses the same format as Firefox for Android and is [documented on firefox-source-docs.mozilla.org](https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/data/core-ping.html).
 
 # Event ping
 
@@ -10,7 +10,7 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 
 # Install campaign tracking
 
-We use [Adjust SDK](https://github.com/adjust/android_sdk) to evaluate the effectiveness of our campaign channel. What data is has been collected is described [here](https://firefox-source-docs.mozilla.org/mobile/android/fennec/adjust.html)
+We use [Adjust SDK](https://github.com/adjust/android_sdk) to evaluate the effectiveness of our campaign channel. What data has been collected is described [here](https://firefox-source-docs.mozilla.org/mobile/android/fennec/adjust.html) same as Firefox for Android. The evaluation process is accomplished by 1. Receive [INSTALL_REFERRER Intent](https://developer.android.com/reference/com/google/android/gms/tagmanager/InstallReferrerReceiver.html) from Google Play; 2. Send the referrer string back to adjust server when the application is [alive](https://developer.android.com/reference/android/app/Application.html#onCreate%28%29).
 
 
 ## Settings
@@ -29,7 +29,7 @@ As part of the event ping the most recent state of the user's setting is sent (d
 
 ## Events
 
-The event ping contains a list of events ([see event format on readthedocs.io](https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/collection/events.html)) for the following actions:
+The event ping contains a list of events ([see event format on firefox-source-docs.mozilla.org](https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/collection/events.html)) for the following actions:
 
 ### Sessions
 
