@@ -12,7 +12,7 @@ Welcome to the Zerda wiki!
 * Major identifiable web compatibility issue
 * Major identifiable performance issue
 * Major identifiable regressions
-* Non-localizable strings
+* Non-localized strings
 * Sec-high, Sec-critical security bugs
 ### P2 (Fix in the next release or iteration)
 * Enhancements/features we surely want in the next release
