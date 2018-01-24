@@ -20,13 +20,15 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 
 As part of the event ping the most recent state of the user's setting is sent (default values in **bold**):
 
-| Setting                  | Key                             | Value
-|--------------------------|---------------------------------|----------------------
-| Locale override          | pref_locale                     | **empty string**/`locale-code`(*)
-| Default Search engine    | pref_search_engine              | [Search engine name](https://github.com/mozilla-tw/Zerda/blob/master/app/src/main/assets/search/search_configuration.json)
-| Clear Browsing Data      | pref_clear_browsing_data        | **pref_clear_browsing_history**, **pref_clear_form_history**, **pref_clear_cookies**, **pref_clear_cookies**
-| Save downloads to        | pref_save_downloads_to          | **pref_saving_path_sd_card** / pref_saving_path_internal_storage
-| Default browser          | pref_default_browser            | true / **false**
+| Setting                        | Key                             | Value
+|--------------------------------|---------------------------------|----------------------
+| Locale override                | pref_locale                     | **empty string**/`locale-code`(*)
+| Default Search engine          | pref_search_engine              | [Search engine name](https://github.com/mozilla-tw/Zerda/blob/master/app/src/main/assets/search/search_configuration.json)
+| Clear Browsing Data            | pref_clear_browsing_data        | **pref_clear_browsing_history**, **pref_clear_form_history**, **pref_clear_cookies**, **pref_clear_cookies**
+| Save downloads to              | pref_save_downloads_to          | **pref_saving_path_sd_card** / pref_saving_path_internal_storage
+| Default browser                | pref_default_browser            | true / **false**
+| Current WebView/Chrome version | pref_webview_version            | ex. 63.0.3239.111 
+
 
 (*) An **empty string** value indicates "System Default" locale is selected.
 
