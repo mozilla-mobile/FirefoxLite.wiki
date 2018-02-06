@@ -1,43 +1,23 @@
-Welcome to the Zerda wiki!
+Welcome to the Firefox Rocket wiki!
 
 # Triage Criteria
-## Definition of priority 
-### P0 (Top blockers)
-* Top Crashes
-* Hangs
-* Testing blockers
-* Data loss
-### P1 (Fix in the current release)
-* Major functional issues those in which a large number of users will be impacted, or a smaller number of users will be significantly impacted
-* Major identifiable web compatibility issue
-* Major identifiable performance issue
-* Major identifiable regressions
-* Not-localized strings
-* Sec-high, Sec-critical security bugs
-### P2 (Fix in the next release or iteration)
-* Enhancements/features we surely want in the next release
-* Non-critical string changes (due to l10n)
-### P3 (Backlog)
-* Polish and other minor issues
-* Other new features
+## Definition of severity
+### S1 
+* Key features (or 1st + 2nd level menu features) not  `working as intended
+* Regression from user point of view (Definition of “Regression” is as below)
+* Crashes (repro. rate/impacted user # will be considered during Priority discussion)
+* 5% key performance drop (per current metrics: Cold App Launch time + Web Page Loading)
 
-## Triage 
-* Meeting : 30mins, weekly at Thu right after stand-up.
-* Nomination by adding bugs to the zerda [bug triage project](https://github.com/mozilla-tw/Zerda/projects/2)
-* Anyone can nominate bugs to the list and we’ll go through the list every Thursday
-* PM makes final arbitration in case of disagreement
-## Release Criteria
-### No P0/P1 issues
-* P0: Crashes, hangs, Show-stoppers, testing blockers, 
-* P1: functionality failure, major Web compatibility issue
-### MTBF (Mean time between failure) (subject to change)
-* 1 crash within 200hrs
-* Better than UC Browser
-### Performance (subject to change)
-* Better than UC Browser, Chrome
-* App launch time
-* Average page loading time
-* No Power leakage
-### Compatibility
-* 80% of websites
-* Top 100 ID websites
+** What is a regression? Basically, if a functionality worked in a previously released version of software stopped working or is working differently and this difference is not a documented change, it’s a regression.  We don’t take what caused the regression and/or what platform the software was deployed on into consideration when we decide if a bug is a regression. The cause of regression (e.g., code changes) is irrelevant when we discuss how to fix the regression (or not).  
+
+### S2
+* 3rd and beyond level menu features not working as intended
+* Major visual impact
+
+### S3
+* Minor visual impact
+
+
+
+### Release blocker: P1 (not necessary S1) will be blockers by default, as a general guideline
+
