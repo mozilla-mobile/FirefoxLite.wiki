@@ -21,3 +21,13 @@ Welcome to the Firefox Rocket wiki!
 
 ### Release blocker: P1 (not necessary S1) will be blockers by default, as a general guideline
 
+# Reporting issues
+## Bug template
+* Steps to reproduce
+* Actual Result (incl. Video or screenshot)
+* Expected Result (incl. Video or screenshot)
+* Reproduction rate, IsIt Regression?
+* Rocket version, Device name
+* Android/WebView version
+* Additional info: for instance, 3rd party app's behavior on the same website
+
