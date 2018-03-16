@@ -170,6 +170,17 @@ The event ping contains a list of events ([see event format on firefox-source-do
 | Change turbo mode value             | action   | change   | firstrun | turbo  | to: true/false           |
 
 
+### Notification
+
+| Event                              | category | method | object          | value    | extra              |
+|------------------------------------|----------|--------|-----------------|----------|--------------------|
+| Show RateApp notification          | action   | show   | feedback        |          |source:notification |   
+| Click RateApp notification         | action   | click  | feedback        |          |source:notification |  
+| Click RateApp notification rate    | action   | click  | feedback        | positive |source:notification |  
+| Click RateApp notification feedback| action   | click  | feedback        | negative |source:notification |  
+| Show Defaut Browser notification   | action   | show   | default_browser |          |source:notification |  
+| Click Defaut Browser notification  | action   | click  | default_browser |          |source:notification |  
+
 <!--
 ### Share to Focus Event
 
