@@ -1,4 +1,6 @@
-Welcome to the Firefox Rocket wiki!
+# Get it
+## [Google Play: Firefox Rocket](https://play.google.com/store/apps/details?id=org.mozilla.rocket)
+## [Download APKs](https://github.com/mozilla-tw/Rocket/releases)
 
 # Triage Criteria
 ## Definition of severity
