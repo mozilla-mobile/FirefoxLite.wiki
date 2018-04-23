@@ -2,9 +2,9 @@
 * [Google Play: Firefox Rocket](https://play.google.com/store/apps/details?id=org.mozilla.rocket)
 * [Download APKs](https://github.com/mozilla-tw/Rocket/releases)
 # Release Schedule 2018
-| Release  | Sprint starts | String freeze | Code freeze | Submission to open beta | Production | Sprint backlog |
+| Release  | Sprint starts | String freeze | Code freeze & RC | Submission to open beta | Production | Sprint backlog |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| 2.1  | April 18 | TBD  | TBD  | May 12  | TBD  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/24) |
+| 2.1  | April 18 | April 30  | May 8  | May 11  | May 15 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/24) |
 | 2.2  | TBD | TBD  | TBD  | TBD  | TBD  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/26)  |
 # Triage criteria
 ## Definition of severity
