@@ -1,8 +1,12 @@
-# Get it
-## [Google Play: Firefox Rocket](https://play.google.com/store/apps/details?id=org.mozilla.rocket)
-## [Download APKs](https://github.com/mozilla-tw/Rocket/releases)
-
-# Triage Criteria
+# Getting the build
+* [Google Play: Firefox Rocket](https://play.google.com/store/apps/details?id=org.mozilla.rocket)
+* [Download APKs](https://github.com/mozilla-tw/Rocket/releases)
+# Release Schedule 2018
+| Release  | Sprint starts | String freeze | Code freeze | Submission to open beta | Production | Sprint backlog |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
+| 2.1  | April 18 | TBD  | TBD  | May 12  | TBD  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/24) |
+| 2.2  | TBD | TBD  | TBD  | TBD  | TBD  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/26)  |
+# Triage criteria
 ## Definition of severity
 ### S1 
 * Key features (or 1st + 2nd level menu features) not  `working as intended
