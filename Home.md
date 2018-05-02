@@ -6,7 +6,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | 2.1  | April 18 | April 30  | May 8  | May 11  | May 15 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/24) |
 | 2.2  | May16 | May22  | May29  | June1(subject to change)| June5  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/26)  |
-| 2.3  | June6 | June22  | June29  | July4(subject to change)  | July6  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/)  |
+| 2.3  | June6 | June22  | June29  | July4(subject to change)  | July6  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/27)  |
 # Triage criteria
 ## Definition of severity
 ### S1 
