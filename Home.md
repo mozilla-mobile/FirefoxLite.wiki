@@ -4,7 +4,7 @@
 # Release Schedule 2018
 | Release  | Sprint starts | String freeze (PR to l10n) | L10n Due |Code freeze & RC | Submission to open beta | Production | Sprint backlog |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | 
-| 2.1  | April 18 | April 30  | May 7 | May 8  | May 11  | May 15 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/24) |
+| 2.1  | April 18 | April 30  | May 7 | May 8  | May 11 (Delayed to May17)  | May 15 (Delayed)| [backlog](https://github.com/mozilla-tw/Rocket/milestone/24) |
 | 2.2  | May16 | May22  | May28  | May29  | June1(subject to change)| June5  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/26)  |
 | 2.3  | June6 | June22  | June28  | June29  | July4(subject to change)  | July6  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/27)  |
 
