@@ -25,9 +25,14 @@ As part of the event ping the most recent state of the user's setting is sent (d
 | Locale override                | pref_locale                     | **empty string**/`locale-code`(*)
 | Default Search engine          | pref_search_engine              | [Search engine name](https://github.com/mozilla-tw/Zerda/blob/master/app/src/main/assets/search/search_configuration.json)
 | Clear Browsing Data            | pref_clear_browsing_data        | **pref_clear_browsing_history**, **pref_clear_form_history**, **pref_clear_cookies**, **pref_clear_cookies**
-| Save downloads to              | pref_save_downloads_to          | **pref_saving_path_sd_card** / pref_saving_path_internal_storage
-| Default browser                | pref_default_browser            | true / **false**
+| Save downloads to*             | pref_save_downloads_to          | **pref_saving_path_sd_card** / pref_saving_path_internal_storage
+| Default browser*               | pref_default_browser            | true / **false**
 | Current WebView/Chrome version | pref_webview_version            | ex. 63.0.3239.111 
+| Turbo Mode*                    | pref_privacy_turbo_mode         |  
+| Learn more on Turbo Mode*      | learn_more                      |  
+| Give Feedback*                 | pref_give_feedback              |  
+| Share with friends*            | pref_share_with_friends         |  
+
 
 
 (*) An **empty string** value indicates "System Default" locale is selected.
@@ -66,9 +71,11 @@ The event ping contains a list of events ([see event format on firefox-source-do
 
 | Event           | category | method  |   object   |    value    |   extra    |
 |-----------------|----------|---------|------------|-------------|------------|
-| Top Site        | action   | open    | home       | link        | on:[index] |
-| Search          | action   | show    | search_bar | search_box  |            |
+| Top Site*       | action   | open    | home       | link        | on:[index] |
+| Search*         | action   | show    | search_bar | search_box  |            |
 | Menu            | action   | show    | menu       | home        |            |
+| Menu*           | action   | show    | tab_tray   | home        |            |
+| Menu*           | action   | add     | tab        | home        |            |
 | Remove top site | action   | remove  | site       | home        |            |
 
 
@@ -78,24 +85,27 @@ The event ping contains a list of events ([see event format on firefox-source-do
 |--------------------------------|----------|----------|---------|-------------|----------------|
 | Show download panel            | action   | click    | menu    | download    |                |
 | Show history panel             | action   | click    | menu    | history     |                |
-| Show screenshot panel          | action   | click    | menu    | capture     |                |
-| Enable/Disable speed mode      | action   | click    | menu    | turbo       | to: true/false |
-| Enable/Disable image blocking  | action   | click    | menu    | block_image | to: true/false |
-| Click to clear cache files     | action   | click    | menu    | clear_cache |                |
+| Show screenshot panel*         | action   | click    | menu    | capture     |                |
+| Enable/Disable speed mode*     | action   | click    | menu    | turbo       | to: true/false |
+| Enable/Disable image blocking* | action   | click    | menu    | block_image | to: true/false |
+| Click to clear cache files*    | action   | click    | menu    | clear_cache |                |
 | Click to enter Settings        | action   | click    | menu    | settings    |                |
 | Forward page browsing          | action   | click    | toolbar | forward     |                |
 | Reload page browsing           | action   | click    | toolbar | reload      |                |
-| Share URL with third-party app | action   | click    | toolbar | link        |                |
+| Share URL with third-party app*| action   | share    | toolbar | link        |                |
+| Add to Home Screen*            | action   | pin_shortcut| toolbar | link        |                |
 | Take current page screenshot   | action   | click    | toolbar | capture     |                |
 
 
 ### Bottom Bar
 
-| Event         | category | method | object     | value      |
-|---------------|----------|--------|------------|------------|
-| Home button   | action   | show   | toolbar    | home       |
-| Search button | action   | show   | search_bar | search_btn |
-| Menu button   | action   | show   | menu       | toolbar    |
+| Event           | category | method | object     | value      |
+|-----------------|----------|--------|------------|------------|
+| Enter Tab Tray* | action   | show   | tab_tray   | toolbar    |
+| Add New Tab*    | action   | add    | tab        | toolbar    |
+| Search button*  | action   | show   | search_bar | search_btn |
+| Menu button     | action   | show   | menu       | toolbar    |
+| Take Screenshot*| action   | click  | toolbar    | capture    |
 
 
 ### Download Panel
@@ -103,7 +113,7 @@ The event ping contains a list of events ([see event format on firefox-source-do
 | Event                             | category | method | object       | value    | extra          |
 |-----------------------------------|----------|--------|--------------|----------|----------------|
 | Show download panel               | action   | click  | panel        | download |                |
-| Open file                         | action   | open   | panel        | file     |                |
+| Open file*                        | action   | open   | panel        | file     |                |
 | Menu                              | action   | show   | menu         | file     |                |
 | Remove from list                  | action   | remove | panel        | file     |                |
 | Delete file                       | action   | delete | panel        | file     |                |
@@ -127,8 +137,8 @@ The event ping contains a list of events ([see event format on firefox-source-do
 
 | Event                          | category | method | object  | value   | extra          |
 |--------------------------------|----------|--------|---------|---------|----------------|
-| Show screenshot panel          | action   | click  | panel   | capture |                |
-| Open file                      | action   | open   | panel   | image   |                |
+| Show screenshot panel*         | action   | click  | panel   | capture |                |
+| Open file*                     | action   | open   | panel   | image   |                |
 | Share screenshot from Snackbar | action   | share  | capture | image   | snackbar: true |
 
 
@@ -136,11 +146,27 @@ The event ping contains a list of events ([see event format on firefox-source-do
 
 | Event             | category | method | object  | value | extra               |
 |-------------------|----------|--------|---------|-------|---------------------|
-| Open link         | action   | click  | capture | link  |                     |
-| Edit screenshot   | action   | edit   | capture | image | success: true/false |
-| Share screenshot  | action   | share  | capture | image | snackbar: false     |
-| Info screenshot   | action   | show   | capture | info  |                     |
-| Delete screenshot | action   | delete | capture | image |                     |
+| Open link*        | action   | open   | capture | link  |                     |
+| Edit screenshot*  | action   | edit   | capture | image | success: true/false |
+| Share screenshot* | action   | share  | capture | image | snackbar: false     |
+| Info screenshot*  | action   | show   | capture | info  |                     |
+| Delete screenshot*| action   | delete | capture | image |                     |
+
+
+### Screenshots SnackBar
+
+| Event              | category | method | object  | value | extra               |
+|--------------------|----------|--------|---------|-------|---------------------|
+| Share via SnackBar*| action   | share  | capture | image |                     |
+
+
+### Tab Tray
+
+| Event             | category | method | object  | value     | extra               |
+|-------------------|----------|--------|---------|-----------|---------------------|
+| Switch Tab*       | action   | show   | tab     | tab_tray  |                     |
+| Close Tab*        | action   | delete | tab     | tab_tray  |                     |
+| Add new Tab*      | action   | add    | tab     | tab_tray  |                     |
 
 
 ### Context Menu
@@ -170,16 +196,52 @@ The event ping contains a list of events ([see event format on firefox-source-do
 | Change turbo mode value             | action   | change   | firstrun | turbo  | to: true/false           |
 
 
-### Notification
+### Contextual Hints -> Give Feedback
 
-| Event                              | category | method | object          | value    | extra              |
-|------------------------------------|----------|--------|-----------------|----------|--------------------|
-| Show RateApp notification          | action   | show   | feedback        |          |source:notification |   
-| Click RateApp notification         | action   | click  | feedback        |          |source:notification |  
-| Click RateApp notification rate    | action   | click  | feedback        | positive |source:notification |  
-| Click RateApp notification feedback| action   | click  | feedback        | negative |source:notification |  
-| Show Defaut Browser notification   | action   | show   | default_browser |          |source:notification |  
-| Click Defaut Browser notification  | action   | click  | default_browser |          |source:notification |  
+| Event                               | category | method | object          | value    | extra                 |
+|-------------------------------------|----------|--------|-----------------|----------|-----------------------|
+| show*                               | action   | show   | feedback        |          |                       |  
+| Dismiss / or tap X*                 | action   | click  | feedback        | dismiss  |source:contextual_hints|
+| Yes, Rate 5 stars*                  | action   | click  | feedback        | positive |source:contextual_hints|
+| No, send feedback*                  | action   | click  | feedback        | negative |source:contextual_hints|
+
+
+### Contextual Hints -> Share with friends
+
+| Event                               | category | method | object          | value    | extra                 |
+|-------------------------------------|----------|--------|-----------------|----------|-----------------------|
+| show*                               | action   | show   | promote_share   |          |                       |  
+| Dismiss / or tap X*                 | action   | click  | promote_share   | dismiss  |source:contextual_hints|
+| Share*                              | action   | click  | promote_share   | share    |source:contextual_hints|
+
+
+### RateAppNotification
+
+| Event                               | category | method | object          | value    | extra              |
+|-------------------------------------|----------|--------|-----------------|----------|--------------------|
+| Show RateApp notification*          | action   | show   | feedback        |          |source:notification |   
+| Click RateApp notification*         | action   | click  | feedback        |          |source:notification |  
+| Click RateApp notification rate*    | action   | click  | feedback        | positive |source:notification |  
+| Click RateApp notification feedback*| action   | click  | feedback        | negative |source:notification |  
+
+
+### RateAppNotification
+
+| Event                               | category | method | object          | value    | extra              |
+|-------------------------------------|----------|--------|-----------------|----------|--------------------|
+| Show Defaut Browser notification*   | action   | show   | default_browser |          |source:notification |  
+| Click Defaut Browser notification*  | action   | click  | default_browser |          |source:notification | 
+
+
+### App Launch
+
+| Event                               | category | method | object          | value    | extra              |
+|-------------------------------------|----------|--------|-----------------|----------|--------------------|
+| App launch via 3rd party intents*   | launch   | app    | external_app    |          |type:text_selection |  
+| rocket app icon                 *   | launch   | app    | launcher        |          |                    |  
+| App launch via 3rd party intents*   | launch   | app    | shortcut        |          |                    |  
+
+NOTE: Event names with "*" will aslo be sent to Firebase if the users checked "Send Usage Data" 
 
 <!--
 ### Share to Focus Event
