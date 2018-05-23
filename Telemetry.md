@@ -6,6 +6,16 @@ Note: Firefox Rocket is still in development and this documentation is subject t
 
 We use [Adjust SDK](https://github.com/adjust/android_sdk) to evaluate the effectiveness of our campaign channel. What data has been collected can be found in the code [here](https://github.com/adjust/android_sdk/blob/0abfac3ace0c10795d78f4d89e2c607d41d13426/Adjust/adjust/src/main/java/com/adjust/sdk/PackageBuilder.java#L210). The evaluation process is accomplished by 1. Receive [INSTALL_REFERRER Intent](https://developer.android.com/reference/com/google/android/gms/tagmanager/InstallReferrerReceiver.html) from Google Play; 2. Send the referrer string back to [adjust server(https://app.adjust.com)](https://github.com/adjust/android_sdk/blob/0abfac3ace0c10795d78f4d89e2c607d41d13426/Adjust/adjust/src/main/java/com/adjust/sdk/Constants.java#L29) when the application is [alive](https://developer.android.com/reference/android/app/Application.html#onCreate%28%29).
 
+# Firefox Rocket uses Firebase to improve our product
+
+Firefox Rocket uses Google’s [Firebase](https://firebase.google.com/) platform to help us improve performance, support crashes, understand your experience with Rocket and improve the user experience through A/B testing and in-product messaging. Below are the specific Firebase Products we use
+* Google Analytics; to analyze anonymous user attributions and behavior to make informed decisions on our product roadmap. 
+* Remote Config; to customize your Rocket experience such as changing the look and feel, rolling out features gradually, running A/B tests, delivering customized content, or making other updates without deploying a new version.
+* Cloud Messaging; to send messages and notifications so we can bring contextual hints to you to help you use Rocket better 
+* Crashlytics; to understand crashes better so you can use Rocket without problems  
+* Performance Monitoring; to diagnose app performance issues so we can keep Rocket really fast
+
+Learn more about Firebase data collection [here](https://support.google.com/firebase/answer/6318039) or you have the option to turn off Firebase by disabling “Send Usage Data” in your Settings.
 
 # Core ping
 
@@ -257,17 +267,6 @@ NOTE: Event names with "*" will aslo be sent to Firebase if the users checked "S
 * An event ping will contain up to but no more than 500 events
 * No more than 40 pings per type (core/event) are stored on disk for upload at a later time
 * No more than 100 pings are sent per day
-
-# Firefox Rocket uses Firebase to improve our product
-
-Firefox Rocket uses Google’s [Firebase](https://firebase.google.com/) platform to help us improve performance, support crashes, understand your experience with Rocket and improve the user experience through A/B testing and in-product messaging. Below are the specific Firebase Products we use
-* Google Analytics; to analyze anonymous user attributions and behavior to make informed decisions on our product roadmap. 
-* Remote Config; to customize your Rocket experience such as changing the look and feel, rolling out features gradually, running A/B tests, delivering customized content, or making other updates without deploying a new version.
-* Cloud Messaging; to send messages and notifications so we can bring contextual hints to you to help you use Rocket better 
-* Crashlytics; to understand crashes better so you can use Rocket without problems  
-* Performance Monitoring; to diagnose app performance issues so we can keep Rocket really fast
-
-Learn more about Firebase data collection [here](https://support.google.com/firebase/answer/6318039) or you have the option to turn off Firebase by disabling “Send Usage Data” in your Settings.
 
 # Implementation notes
 
