@@ -8,7 +8,7 @@ We use [Adjust SDK](https://github.com/adjust/android_sdk) to evaluate the effec
 
 # Firefox Rocket uses Firebase to improve our product
 
-Firefox Rocket uses Google’s [Firebase](https://firebase.google.com/) platform to help us improve performance, support crashes, understand your experience with Rocket and improve the user experience through A/B testing and in-product messaging. Below are the specific Firebase Products we use
+Starting from v2.1, Firefox Rocket also uses Google’s [Firebase](https://firebase.google.com/) platform to help us improve performance, support crashes, understand your experience with Rocket and improve the user experience through A/B testing and in-product messaging. Below are the specific Firebase Products we use
 * Google Analytics; to analyze anonymous user attributions and behavior to make informed decisions on our product roadmap. 
 * Remote Config; to customize your Rocket experience such as changing the look and feel, rolling out features gradually, running A/B tests, delivering customized content, or making other updates without deploying a new version.
 * Cloud Messaging; to send messages and notifications so we can bring contextual hints to you to help you use Rocket better 
