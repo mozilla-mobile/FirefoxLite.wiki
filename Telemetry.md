@@ -252,6 +252,12 @@ NOTE: Event names with "*" will aslo be sent to Firebase if the users checked "S
 | Shared Search Terms to Focus                | action   | share_intent  | app            | search          |
 -->
 
+## Limits
+
+* An event ping will contain up to but no more than 500 events
+* No more than 40 pings per type (core/event) are stored on disk for upload at a later time
+* No more than 100 pings are sent per day
+
 # Firefox Rocket uses Firebase to improve our product
 
 Firefox Rocket uses Google’s Firebase platform to help us improve performance, support crashes, understand your experience with Rocket and improve the user experience through A/B testing and in-product messaging. Below are the specific Firebase Products we use
@@ -260,13 +266,8 @@ Firefox Rocket uses Google’s Firebase platform to help us improve performance,
 * Cloud Messaging; to send messages and notifications so we can bring contextual hints to you to help you use Rocket better 
 * Crashlytics; to understand crashes better so you can use Rocket without problems  
 * Performance Monitoring; to diagnose app performance issues so we can keep Rocket really fast
+
 Learn more about Firebase data collection here or you have the option to turn off Firebase by disabling “Send Usage Data” in your Settings.
-
-## Limits
-
-* An event ping will contain up to but no more than 500 events
-* No more than 40 pings per type (core/event) are stored on disk for upload at a later time
-* No more than 100 pings are sent per day
 
 # Implementation notes
 
