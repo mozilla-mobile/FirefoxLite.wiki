@@ -252,6 +252,16 @@ NOTE: Event names with "*" will aslo be sent to Firebase if the users checked "S
 | Shared Search Terms to Focus                | action   | share_intent  | app            | search          |
 -->
 
+# Firefox Rocket uses Firebase to improve our product
+
+Firefox Rocket uses Google’s Firebase platform to help us improve performance, support crashes, understand your experience with Rocket and improve the user experience through A/B testing and in-product messaging. Below are the specific Firebase Products we use
+* Google Analytics; to analyze anonymous user attributions and behavior to make informed decisions on our product roadmap. 
+* Remote Config; to customize your Rocket experience such as changing the look and feel, rolling out features gradually, running A/B tests, delivering customized content, or making other updates without deploying a new version.
+* Cloud Messaging; to send messages and notifications so we can bring contextual hints to you to help you use Rocket better 
+* Crashlytics; to understand crashes better so you can use Rocket without problems  
+* Performance Monitoring; to diagnose app performance issues so we can keep Rocket really fast
+Learn more about Firebase data collection here or you have the option to turn off Firebase by disabling “Send Usage Data” in your Settings.
+
 ## Limits
 
 * An event ping will contain up to but no more than 500 events
