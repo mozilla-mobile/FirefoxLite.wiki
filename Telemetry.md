@@ -267,7 +267,7 @@ Firefox Rocket uses Google’s [Firebase](https://firebase.google.com/) platform
 * Crashlytics; to understand crashes better so you can use Rocket without problems  
 * Performance Monitoring; to diagnose app performance issues so we can keep Rocket really fast
 
-Learn more about Firebase data collection here or you have the option to turn off Firebase by disabling “Send Usage Data” in your Settings.
+Learn more about Firebase data collection [here](https://support.google.com/firebase/answer/6318039) or you have the option to turn off Firebase by disabling “Send Usage Data” in your Settings.
 
 # Implementation notes
 
