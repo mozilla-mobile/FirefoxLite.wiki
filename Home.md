@@ -6,7 +6,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | 
 | 2.1  | April 18 | April 30  | May 7 | ~~May 8~~ May17| ~~May 11~~  May18| ~~May 15~~ ~~May21~~| [backlog](https://github.com/mozilla-tw/Rocket/milestone/24) |
 | 2.2  | ~~May16~~ May22 | ~~May22~~ May25  | ~~May28~~  June1 | ~~May29~~ June4 | ~~June1~~ June6| ~~June5~~ June8  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/26)  |
-| 2.3  | ~~June6~~ June11| June22  | June28  | June29  | ~~July4~~ July5  | July6  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/27)  |
+| 2.3  | ~~June6~~ June11| June22  | June28  | June29  | ~~July4~~ July5  | ~~July6~~ July9 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/27)  |
 | 2.4  | July9 | July13  | July19  | July20  | July25  | July27  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/29)  |
 | 2.4.1  | same as 2.4 | July13  | July26  | July27  | Aug1  | TBD  | same as 2.4 |
 
