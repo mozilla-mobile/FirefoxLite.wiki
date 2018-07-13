@@ -44,3 +44,6 @@ Note: date/time is by UTC+8 EOD
 * Android/WebView version
 * Additional info: for instance, 3rd party app's behavior on the same website
 
+# Reporting security bugs
+This github repo is public so for security bug please go file on [bugzilla](https://bugzilla.mozilla.org/enter_bug.cgi?product=Emerging%20Markets). 
+Choose product "Emerging Markets" and component "Security: Rocket".
