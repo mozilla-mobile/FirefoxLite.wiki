@@ -11,10 +11,13 @@
 | 2.4  | July9 | July13  | ~~July19~~ July24  | ~~July20~~ July24  | ~~July25~~ internal only  | ~~July27~~ internal only  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/29)  |
 ## August ~ December   
 | Sprint  | Release  | Sprint starts | String freeze (PR to l10n) | L10n Due |Code freeze & RC | Submission to open beta | Production | Sprint backlog |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
 | Annapurna | 3.0 | July30 | Aug2  | Aug8  | Aug9  | Aug10  | Aug13  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/31) |
-| TBD | TBD  | Aug13 | Aug16  | Aug22  | Aug23  | Aug24  | Aug27  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/30) |
-
+| Banderpunch | TBD  | Aug13 | Aug16  | Aug22  | Aug23  | Aug24  | Aug27  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/30) |
+| C | TBD  | Aug27 | Aug30  | Sep5  | Sep6  | Sep7 | Sep10  | [backlog] |
+| D | TBD  | Sep10 | Sep13  | Sep19  | Sep20  | Sep21 | Sep24  | [backlog] |
+| E | TBD  | Sep24 | Sep27  | Oct3  | Oct4  | Oct5 | Oct8 | [backlog] |
+| E | TBD  | Sep24 | Sep27  | Oct3  | Oct4  | Oct5 | Oct8 | [backlog] |
 
 Note: date/time is by UTC+8 EOD
 # Triage criteria
