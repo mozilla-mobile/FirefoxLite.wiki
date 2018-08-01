@@ -8,6 +8,9 @@
 | 2.2  | ~~May16~~ May22 | ~~May22~~ May25  | ~~May28~~  June1 | ~~May29~~ June4 | ~~June1~~ June6| ~~June5~~ June8  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/26)  |
 | 2.3  | ~~June6~~ June11| June22  | June28  | June29  | ~~July4~~ July5  | ~~July6~~ July9 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/27)  |
 | 2.4  | July9 | July13  | ~~July19~~ July24  | ~~July20~~ July24  | ~~July25~~ internal only  | ~~July27~~ internal only  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/29)  |
+## 2018 August ~ December   
+| Release  | Sprint starts | String freeze (PR to l10n) | L10n Due |Code freeze & RC | Submission to open beta | Production | Sprint backlog |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
 | 2.4.1  | July30 | Aug2  | Aug8  | Aug9  | Aug10  | Aug13  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/31) |
 | 2.5  | Aug13 | Aug16  | Aug22  | Aug23  | Aug24  | Aug27  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/30) |
 
