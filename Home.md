@@ -17,7 +17,12 @@
 | C | TBD  | Aug27 | Aug30  | Sep5  | Sep6  | Sep7 | Sep10  | [backlog] |
 | D | TBD  | Sep10 | Sep13  | Sep19  | Sep20  | Sep21 | Sep24  | [backlog] |
 | E | TBD  | Sep24 | Sep27  | Oct3  | Oct4  | Oct5 | Oct8 | [backlog] |
-| E | TBD  | Sep24 | Sep27  | Oct3  | Oct4  | Oct5 | Oct8 | [backlog] |
+| F | TBD  | Oct8 | Oct11  | Oct17  | Oct18  | Oct19 | Oct22 | [backlog] |
+| G | TBD  | Oct22 | Oct25  | Oct31  | Nov1  | Nov2 | Nov5 | [backlog] |
+| H | TBD  | Nov5 | Nov8  | Nov14 | Nov15  | Nov16 | Nov19 | [backlog] |
+| I | TBD  | Nov19 | Nov22  | Nov28 | Nov29  | Nov30 | Dec3 | [backlog] |
+| J | TBD  | Dec3 | Dec6  | Dec12 | Dec13  | Dec14 | Dec17 | [backlog] |
+| K | TBD  | Dec17 | De20  | Dec26 | Dec27  | Dec28 | Dec31 | [backlog] |
 
 Note: date/time is by UTC+8 EOD
 # Triage criteria
