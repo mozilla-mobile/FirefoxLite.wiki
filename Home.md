@@ -2,13 +2,14 @@
 * [Google Play: Firefox Rocket](https://play.google.com/store/apps/details?id=org.mozilla.rocket)
 * [Download APKs](https://github.com/mozilla-tw/Rocket/releases)
 # Release Schedule 2018
+## April ~ July   
 | Release  | Sprint starts | String freeze (PR to l10n) | L10n Due |Code freeze & RC | Submission to open beta | Production | Sprint backlog |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | 
 | 2.1  | April 18 | April 30  | May 7 | ~~May 8~~ May17| ~~May 11~~  May18| ~~May 15~~ ~~May21~~| [backlog](https://github.com/mozilla-tw/Rocket/milestone/24) |
 | 2.2  | ~~May16~~ May22 | ~~May22~~ May25  | ~~May28~~  June1 | ~~May29~~ June4 | ~~June1~~ June6| ~~June5~~ June8  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/26)  |
 | 2.3  | ~~June6~~ June11| June22  | June28  | June29  | ~~July4~~ July5  | ~~July6~~ July9 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/27)  |
 | 2.4  | July9 | July13  | ~~July19~~ July24  | ~~July20~~ July24  | ~~July25~~ internal only  | ~~July27~~ internal only  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/29)  |
-## 2018 August ~ December   
+## August ~ December   
 | Release  | Sprint starts | String freeze (PR to l10n) | L10n Due |Code freeze & RC | Submission to open beta | Production | Sprint backlog |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
 | 2.4.1  | July30 | Aug2  | Aug8  | Aug9  | Aug10  | Aug13  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/31) |
