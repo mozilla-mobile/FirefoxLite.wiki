@@ -265,12 +265,19 @@ NOTE: Event names with "*" will aslo be sent to Firebase if the users checked "S
 
 ### Private Mode
 
-| Event                               | category | method | object          | value    | extra              |
-|-------------------------------------|----------|--------|-----------------|----------|--------------------|
-| Switch to Private Home              | action   | change | private_mode    | enter    |                    |  
-| Switch to Tab Tray                  | action   | change | private_mode    | exit     |                    |  
-| End private mode via notification   | action   | clear  | private_mode    |          |source:notification |  
+| Event                               | category | method | object          | value    | extra               |
+|-------------------------------------|----------|--------|-----------------|----------|---------------------|
+| Switch to Private Home              | action   | change | private_mode    | enter    |                     |  
+| Switch to Tab Tray                  | action   | change | private_mode    | exit     |                     |  
+| End private mode via notification   | action   | clear  | private_mode    |          | source:notification |  
 
+### Home Page Banner
+
+| Event                             | category | method | object | value      | extra                                |
+|-----------------------------------|----------|--------|--------|------------|--------------------------------------|
+| Click on a banner page background | action   | click  | banner | background | source: <page_id>                    |
+| Click on a banner page item       | action   | click  | banner | item       | source: <page_id>, on: <item_index>  |
+| Swipe the banner                  | action   | swipe  | banner | page       | direction: 1/-1, to: <page_index>    |
 
 ## Limits
 
