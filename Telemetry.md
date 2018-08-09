@@ -262,6 +262,16 @@ NOTE: Event names with "*" will aslo be sent to Firebase if the users checked "S
 | Shared Search Terms to Focus                | action   | share_intent  | app            | search          |
 -->
 
+
+### Private Mode
+
+| Event                               | category | method | object          | value    | extra              |
+|-------------------------------------|----------|--------|-----------------|----------|--------------------|
+| Switch to Private Home              | action   | change | private_mode    | enter    |                    |  
+| Switch to Tab Tray                  | action   | change | private_mode    | exit     |                    |  
+| End private mode via notification   | action   | clear  | private_mode    |          |source:notification |  
+
+
 ## Limits
 
 * An event ping will contain up to but no more than 500 events
