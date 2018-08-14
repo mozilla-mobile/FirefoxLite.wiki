@@ -268,6 +268,7 @@ The event ping contains a list of events ([see event format on firefox-source-do
 |                                                 | action   | click  | bookmark | enter    |                    |
 |                                                 | action   | click  | bookmark | enter    |                    |
 |                                                 | action   | click  | bookmark | enter    |                    |
+|                                                 | action   | click  | bookmark | enter    |                    |
 | Bookmarks in the menu is clicked            | action   | change | bookmark | exit     |                     |
 | When Star is clicked notification   | action   | clear  | bookmark    |          | source:notification |
 | When the context menu of a bookmark is opned | action   | clear  | bookmark|          | source:notification |
