@@ -262,19 +262,15 @@ The event ping contains a list of events ([see event format on firefox-source-do
 
 ### Bookmark (Since 2.3)
 
-| Event                                           | category | method | object   | value    | extra              |
-|-------------------------------------------------|----------|--------|----------|----------|--------------------|
-| Click on the Bookmarks Tab in the library panel | action   | click  | bookmark | enter    |                    |
-|                                                 | action   | click  | bookmark | enter    |                    |
-|                                                 | action   | click  | bookmark | enter    |                    |
-|                                                 | action   | click  | bookmark | enter    |                    |
-|                                                 | action   | click  | bookmark | enter    |                    |
-| Bookmarks in the menu is clicked            | action   | change | bookmark | exit     |                     |
-| When Star is clicked notification   | action   | clear  | bookmark    |          | source:notification |
-| When the context menu of a bookmark is opned | action   | clear  | bookmark|          | source:notification |
-| Context Menu Remove       | action   | change | bookmark    | enter    |                     | 
-| Context Menu Edit  | action   | change | bookmark    | exit     |                     | 
-| Bookmark item clicked  | action   | clear  | bookmark    |          | source:notification |
+| Event                                           | category | method | object  | value    | extra          |
+|-------------------------------------------------|----------|--------|---------|----------|----------------|
+| Click on the Bookmarks Tab in the library panel | action   | click  | panel   | bookmark |                |
+| Click on the Bookmarks Icon in menu             | action   | click  | menu    | bookmark |                |
+| Click on the star in bookmark                   | action   | share  | toolbar | bookmark | to: true/false |
+| Click on the more actions icon in a bookmark    | action   | show   | menu    | bookmark |                |
+| Click on the remove option in more actions      | action   | remove | panel   | bookmark |                |
+| Click on the edit option in more actions        | action   | edit   | panel   | bookmark |                |
+| Click on a bookmark item to open it             | action   | open   | panel   | bookmark |                |
 
 ### Private Mode (Since 3.0)
 
