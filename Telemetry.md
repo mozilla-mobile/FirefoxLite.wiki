@@ -251,8 +251,6 @@ The event ping contains a list of events ([see event format on firefox-source-do
 | rocket app icon                 *   | launch   | app    | launcher        |          |                    |  
 | App launch via 3rd party intents*   | launch   | app    | shortcut        |          |                    |  
 
-NOTE: Event names with "*" will aslo be sent to Firebase if the users checked "Send Usage Data" 
-
 <!--
 ### Share to Focus Event
 
@@ -262,8 +260,22 @@ NOTE: Event names with "*" will aslo be sent to Firebase if the users checked "S
 | Shared Search Terms to Focus                | action   | share_intent  | app            | search          |
 -->
 
+### Bookmark (Since 2.3)
 
-### Private Mode
+| Event                                           | category | method | object   | value    | extra              |
+|-------------------------------------------------|----------|--------|----------|----------|--------------------|
+| Click on the Bookmarks Tab in the library panel | action   | click  | bookmark | enter    |                    |
+|                                                 | action   | click  | bookmark | enter    |                    |
+|                                                 | action   | click  | bookmark | enter    |                    |
+|                                                 | action   | click  | bookmark | enter    |                    |
+| Bookmarks in the menu is clicked            | action   | change | bookmark | exit     |                     |
+| When Star is clicked notification   | action   | clear  | bookmark    |          | source:notification |
+| When the context menu of a bookmark is opned | action   | clear  | bookmark|          | source:notification |
+| Context Menu Remove       | action   | change | bookmark    | enter    |                     | 
+| Context Menu Edit  | action   | change | bookmark    | exit     |                     | 
+| Bookmark item clicked  | action   | clear  | bookmark    |          | source:notification |
+
+### Private Mode (Since 3.0)
 
 | Event                               | category | method | object          | value    | extra               |
 |-------------------------------------|----------|--------|-----------------|----------|---------------------|
@@ -271,13 +283,15 @@ NOTE: Event names with "*" will aslo be sent to Firebase if the users checked "S
 | Switch to Tab Tray                  | action   | change | private_mode    | exit     |                     |  
 | End private mode via notification   | action   | clear  | private_mode    |          | source:notification |  
 
-### Home Page Banner
+### Home Page Banner (Since 3.0)
 
 | Event                             | category | method | object | value      | extra                                |
 |-----------------------------------|----------|--------|--------|------------|--------------------------------------|
 | Click on a banner page background | action   | click  | banner | background | source: <page_id>                    |
 | Click on a banner page item       | action   | click  | banner | item       | source: <page_id>, on: <item_index>  |
 | Swipe the banner                  | action   | swipe  | banner | page       | direction: 1/-1, to: <page_index>    |
+
+NOTE: Event names with "*" will aslo be sent to Firebase if the users checked "Send Usage Data" 
 
 ## Limits
 
