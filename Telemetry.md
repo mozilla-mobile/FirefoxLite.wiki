@@ -109,14 +109,15 @@ The event ping contains a list of events ([see event format on firefox-source-do
 
 ### Bottom Bar
 
-| Event           | category | method | object     | value      |
-|-----------------|----------|--------|------------|------------|
-| Enter Tab Tray  | action   | show   | tab_tray   | toolbar    |
-| Add New Tab     | action   | add    | tab        | toolbar    |
-| Search button   | action   | show   | search_bar | search_btn |
-| Menu button     | action   | show   | menu       | toolbar    |
-| Take Screenshot | action   | click  | toolbar    | capture    |
+| Event           | category | method | object     | value      | extra          |
+|-----------------|----------|--------|------------|------------|----------------|
+| Enter Tab Tray  | action   | show   | tab_tray   | toolbar    |                |
+| Add New Tab     | action   | add    | tab        | toolbar    |                |
+| Search button   | action   | show   | search_bar | search_btn |                |
+| Menu button     | action   | show   | menu       | toolbar    |                |
+| Take Screenshot | action   | click  | toolbar    | capture    |category:<note> |
 
+* Note: In [issue 1987](https://github.com/mozilla-tw/Rocket/issues/1987), we categorize the URL and send the usage data. The mapping table can be found [here](https://github.com/mozilla-tw/Rocket/blob/99e863ed388817ac956a7a2511dda81eae6470c7/app/src/main/assets/screenshots-mapping.json)
 
 ### Download Panel
 
