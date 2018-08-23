@@ -198,7 +198,7 @@ The event ping contains a list of events ([see event format on firefox-source-do
 | Setting changed           | action   | change   | settings   | < key > | `{ "to": <value> }` |
 
 Notes:
-When users change the settings in our app, we'd like to know how they are using our app. Here's the list: https://github.com/mozilla-tw/Rocket/blob/e6b0a76d7c08e3ff4e978f62a605eaa7d348c261/app/src/main/java/org/mozilla/focus/telemetry/TelemetryWrapper.java#L851
+When users change the settings in our app, we'd like to know how they are using our app. [Here's the list](https://github.com/mozilla-tw/Rocket/blob/e6b0a76d7c08e3ff4e978f62a605eaa7d348c261/app/src/main/java/org/mozilla/focus/telemetry/TelemetryWrapper.java#L851)
  
 
 ### Firstrun
@@ -293,7 +293,7 @@ When users change the settings in our app, we'd like to know how they are using 
 
 ### Screenshot Category
 
-[To help us design a better Firefox Rocket Screenshot experience](https://github.com/mozilla-tw/Rocket/issues/1987), with v3.1, we will start to collect the category of your screenshots based on the URL you took the screenshots on. [The actual URL will not be shared and they will be categorized](https://github.com/mozilla-tw/Rocket/blob/78b536bda9b7fa435a4013514cf1c40faf591813/app/src/main/assets/screenshots-mapping.json) into these categories only:
+[To help us design a better Firefox Rocket Screenshot experience](https://github.com/mozilla-tw/Rocket/issues/1987), with v3.1, we will start to collect the category of your screenshots based on the URL you took the screenshots on. [The actual URL will not be shared and they will be categorized](https://github.com/mozilla-tw/Rocket/blob/master/app/src/main/assets/screenshots-mapping.json) into these categories only:
 - Search Engine
 - Video
 - Social Network
