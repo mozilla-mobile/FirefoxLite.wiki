@@ -104,7 +104,7 @@ The event ping contains a list of events ([see event format on firefox-source-do
 | Reload page browsing           | action   | click    | toolbar | reload      |                |
 | Share URL with third-party app | action   | share    | toolbar | link        |                |
 | Add to Home Screen             | action   | pin_shortcut| toolbar | link        |                |
-| Take current page screenshot   | action   | click    | toolbar | capture     |                |
+| Take current page screenshot   | action   | click    | toolbar | capture     |category:[Screenshot Category](#screenshot-category)|
 
 
 ### Bottom Bar
@@ -115,9 +115,8 @@ The event ping contains a list of events ([see event format on firefox-source-do
 | Add New Tab     | action   | add    | tab        | toolbar    |                |
 | Search button   | action   | show   | search_bar | search_btn |                |
 | Menu button     | action   | show   | menu       | toolbar    |                |
-| Take Screenshot | action   | click  | toolbar    | capture    |category:<note> |
+| Take Screenshot | action   | click  | toolbar    | capture    |category:[Screenshot Category](#screenshot-category)|
 
-* Note: In [issue 1987](https://github.com/mozilla-tw/Rocket/issues/1987), we categorize the URL and send the usage data. The mapping table can be found [here](https://github.com/mozilla-tw/Rocket/blob/99e863ed388817ac956a7a2511dda81eae6470c7/app/src/main/assets/screenshots-mapping.json)
 
 ### Download Panel
 
@@ -150,18 +149,18 @@ The event ping contains a list of events ([see event format on firefox-source-do
 |--------------------------------|----------|--------|---------|---------|----------------|
 | Show screenshot panel          | action   | click  | panel   | capture |                |
 | Open file                      | action   | open   | panel   | image   |                |
-| Share screenshot from Snackbar | action   | share  | capture | image   | snackbar: true |
+| Share screenshot from Snackbar | action   | share  | capture | image   | snackbar: true , category:[Screenshot Category](#screenshot-category)|
 
 
 ### Screenshot Viewer
 
 | Event             | category | method | object  | value | extra               |
 |-------------------|----------|--------|---------|-------|---------------------|
-| Open link         | action   | open   | capture | link  |                     |
-| Edit screenshot   | action   | edit   | capture | image | success: true/false |
-| Share screenshot  | action   | share  | capture | image | snackbar: false     |
-| Info screenshot   | action   | show   | capture | info  |                     |
-| Delete screenshot | action   | delete | capture | image |                     |
+| Open link         | action   | open   | capture | link  | category:[Screenshot Category](#screenshot-category)|
+| Edit screenshot   | action   | edit   | capture | image | success: true/false, category:[Screenshot Category](#screenshot-category) |
+| Share screenshot  | action   | share  | capture | image | snackbar: false, category:[Screenshot Category](#screenshot-category)     |
+| Info screenshot   | action   | show   | capture | info  | category:[Screenshot Category](#screenshot-category)                    |
+| Delete screenshot | action   | delete | capture | image | category:[Screenshot Category](#screenshot-category)                   |
 
 
 ### Screenshots SnackBar
@@ -198,6 +197,9 @@ The event ping contains a list of events ([see event format on firefox-source-do
 |---------------------------|----------|----------|------------|---------|---------------------|
 | Setting changed           | action   | change   | settings   | < key > | `{ "to": <value> }` |
 
+Notes:
+When users change the settings in our app, we'd like to know how they are using our app. Here's the list: https://github.com/mozilla-tw/Rocket/blob/e6b0a76d7c08e3ff4e978f62a605eaa7d348c261/app/src/main/java/org/mozilla/focus/telemetry/TelemetryWrapper.java#L851
+ 
 
 ### Firstrun
 
@@ -289,9 +291,22 @@ The event ping contains a list of events ([see event format on firefox-source-do
 | Click on a banner page item       | action   | click  | banner | item       | source: <page_id>, on: <item_index>  |
 | Swipe the banner                  | action   | swipe  | banner | page       | direction: 1/-1, to: <page_index>    |
 
-Notes:
-When users change the settings in our app, we'd like to know how they are using our app. Here's the list: https://github.com/mozilla-tw/Rocket/blob/e6b0a76d7c08e3ff4e978f62a605eaa7d348c261/app/src/main/java/org/mozilla/focus/telemetry/TelemetryWrapper.java#L851
- 
+### Screenshot Category
+
+[To help us design a better Firefox Rocket Screenshot experience](https://github.com/mozilla-tw/Rocket/issues/1987), with v3.1, we will start to collect the category of your screenshots based on the URL you took the screenshots on. [The actual URL will not be shared and they will be categorized](https://github.com/mozilla-tw/Rocket/blob/78b536bda9b7fa435a4013514cf1c40faf591813/app/src/main/assets/screenshots-mapping.json) into these categories only:
+- Search Engine
+- Video
+- Social Network
+- Portal
+- Portal (Articles)
+- Shopping
+- Collaborative
+- Email
+- Weblogs
+- Banking
+- Others
+
+
 ## Limits
 
 * An event ping will contain up to but no more than 500 events
