@@ -13,7 +13,7 @@
 | Sprint  | Release  | Begin | String freeze | L10n Due | RC | Open beta | Production | Sprint backlog |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
 | Annapurna | 3.0 | July30 | Aug2  | Aug8  | Aug9  | Aug10  | ~Aug13~ Aug14  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/31) |
-| Banderpunch | 3.1  | Aug13 | Aug16  | Aug22  | Aug23  | Aug24  | Aug27  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/30) |
+| Banderpunch | 3.1  | Aug13 | Aug16  | Aug22  | Aug23  | ~Aug24~ | ~Aug27~  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/30) |
 | Canlaon | TBD  | Aug27 | Aug30  | Sep5  | Sep6  | Sep7 | Sep10  | [backlog] |
 | Dena | TBD  | Sep10 | Sep13  | Sep19  | Sep20  | Sep21 | Sep24  | [backlog] |
 | Everest | TBD  | Sep24 | Sep27  | Oct3  | Oct4  | Oct5 | Oct8 | [backlog] |
