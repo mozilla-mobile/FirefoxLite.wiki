@@ -291,6 +291,19 @@ When users change the settings in our app, we'd like to know how they are using 
 | Click on a banner page item       | action   | click  | banner | item       | source: <page_id>, on: <item_index>  |
 | Swipe the banner                  | action   | swipe  | banner | page       | direction: 1/-1, to: <page_index>    |
 
+### Feature Survey -> WiFi Finder or VPN
+
+| Event                               | category | method | object       | value       | extra                 |
+|-------------------------------------|----------|--------|--------------|-------------|-----------------------|
+| Click WiFi finder survey icon       | action   | click  | home         | wifi_finder |                       |  
+| Click 'Yes' in WiFi finder survey   | action   | click  | doorhanger   | positive    |source:wifi_finder     |
+| Click 'No' in WiFi finder survey    | action   | click  | doorhanger   | negative    |source:wifi_finder     |
+| Dismiss the WiFi finder survey      | action   | click  | doorhanger   | dismiss     |source:wifi_finder     |
+| Click VPN survey icon               | action   | click  | home         | vpn         |                       |  
+| Click 'Yes' in VPN survey           | action   | click  | doorhanger   | positive    |source:vpn             |
+| Click 'No' in VPN survey            | action   | click  | doorhanger   | negative    |source:vpn             |
+| Dismiss the VPN survey              | action   | click  | doorhanger   | dismiss     |source:vpn             |
+
 ### Screenshot Category
 
 [To help us design a better Firefox Rocket Screenshot experience](https://github.com/mozilla-tw/Rocket/issues/1987), with v3.1, we will start to collect the category of your screenshots based on the URL you took the screenshots on. [The actual URL will not be shared and they will be categorized](https://github.com/mozilla-tw/Rocket/blob/master/app/src/main/assets/screenshots-mapping.json) into these categories only:
