@@ -16,8 +16,8 @@
 | Banderpunch | 3.1  | Aug13 | Aug16  | Aug22  | Aug23  | ~Aug24~ Aug28 | ~Aug27~ Aug30  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/30) |
 | Canlaon | 3.2  | Aug27 | Aug30  | Sep5  | Sep6  | ~Sep7~Sep19 | ~Sep10~Sep21  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/32)|
 | Dena | 3.3  | Sep10 | Sep13  | Sep19  | Sep20  | ~Sep21~Sep27 | ~Sep24~Oct1  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/34) |
-| Everest | TBD  | ~Sep24~Sep25 | Sep27  | Oct3  | Oct4  | Oct5 | Oct8 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/35) |
-| Fuji-san | TBD  | Oct8 | Oct11  | Oct17  | Oct18  | Oct19 | Oct22 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/35) |
+| Everest | 3.4  | ~Sep24~Sep25 | Sep27  | Oct3  | Oct4  | Oct5 | Oct8 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/35) |
+| Fuji-san | 4.0  | Oct8 | Oct11  | Oct17  | Oct18  | Oct19 | Oct22 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/36) |
 | Gede | TBD  | Oct22 | Oct25  | Oct31  | Nov1  | Nov2 | Nov5 | [backlog] |
 | Hallasan | TBD  | Nov5 | Nov8  | Nov14 | Nov15  | Nov16 | Nov19 | [backlog] |
 | Isarog | TBD  | Nov19 | Nov22  | Nov28 | Nov29  | Nov30 | Dec3 | [backlog] |
