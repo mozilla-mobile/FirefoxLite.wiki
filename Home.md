@@ -18,8 +18,8 @@
 | Dena | 3.3  | Sep10 | Sep13  | Sep19  | Sep20  | ~Sep21~Sep27 | ~Sep24~Oct1  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/34) |
 | Everest | 3.4  | ~Sep24~Sep25 | Sep27  | Oct3  | Oct4  | Oct5 | Oct8 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/35) |
 | Fuji-san | 4.0  | Oct8 | Oct11  | Oct17  | Oct18  | Oct19 | Oct22 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/36) |
-| Gede | TBD  | Oct22 | Oct25  | Oct31  | Nov1  | Nov2 | Nov5 | [backlog] |
-| Hallasan | TBD  | Nov5 | Nov8  | Nov14 | Nov15  | Nov16 | Nov19 | [backlog] |
+| Gede | TBD  | Oct22 | ~Oct25~  | ~Oct31~  | ~Nov1~Oct25  | ~Nov2~Oct26 | ~Nov5~Nov1 | [backlog] |
+| Hallasan | TBD  | ~Nov5~Oct29 | ~Nov8~Nov1  | ~Nov14~Nov7 | ~Nov15~Nov8  | ~Nov16~Nov9 | ~Nov19~Nov12 | [backlog] |
 | Isarog | TBD  | Nov19 | Nov22  | Nov28 | Nov29  | Nov30 | Dec3 | [backlog] |
 | Jampayang | TBD  | Dec3 | Dec6  | Dec12 | Dec13  | Dec14 | Dec17 | [backlog] |
 | K2 | TBD  | Dec17 | De20  | Dec26 | Dec27  | Dec28 | Dec31 | [backlog] |
