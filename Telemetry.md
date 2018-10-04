@@ -253,6 +253,7 @@ When users change the settings in our app, we'd like to know how they are using 
 | App launch via 3rd party intents    | launch   | app    | external_app    |          |type:text_selection |  
 | rocket app icon                     | launch   | app    | launcher        |          |                    |  
 | App launch via 3rd party intents    | launch   | app    | shortcut        |          |                    |  
+| App launch via web search intents   | launch   | app    | web_search      |          |                    |  
 
 <!--
 ### Share to Focus Event
