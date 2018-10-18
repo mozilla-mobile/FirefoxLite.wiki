@@ -307,11 +307,9 @@ When users change the settings in our app, we'd like to know how they are using 
 
 ### Night Mode
 
-| Event                          | category | method | object  | value                 | extra                         
-        |
-|--------------------------------|----------|--------|---------|-----------------------|----------------------------------|
-| Click "Night Mode" on menu     | action   | change | menu    | night_mode            |to:true/false             
-        |  
+| Event                          | category | method | object  | value                 | extra                  |
+|--------------------------------|----------|--------|---------|-----------------------|------------------------|
+| Click "Night Mode" on menu     | action   | change | menu    | night_mode            |to:true/false           |  
 | Change "Night mode brightness" | action   | change | setting | night_mode_brightness |source: menu|setting, to:0-100|
 
 ### Screenshot Category
