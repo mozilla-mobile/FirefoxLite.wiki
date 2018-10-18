@@ -1,4 +1,4 @@
-## Data Review Process in Rocket (Draft)
+## Data Review Process in Rocket
 We have [Forms for Firefox Data Collection Review Process](https://github.com/mozilla/data-review) for all Mozilla products.
 Since Rocket is an experimental product and only target regional users, we'll take a little bit different approach in Rocket.
 For every data review request, we'll review them internally (we used to request data review from data stewards)
