@@ -305,6 +305,15 @@ When users change the settings in our app, we'd like to know how they are using 
 | Click 'No' in VPN survey            | action   | click  | doorhanger   | negative    |source:vpn             |
 | Dismiss the VPN survey              | action   | click  | doorhanger   | dismiss     |source:vpn             |
 
+### Night Mode
+
+| Event                          | category | method | object  | value                 | extra                         
+        |
+|--------------------------------|----------|--------|---------|-----------------------|----------------------------------|
+| Click "Night Mode" on menu     | action   | change | menu    | night_mode            |to:true/false             
+        |  
+| Change "Night mode brightness" | action   | change | setting | night_mode_brightness |source: menu|setting, to:0-100|
+
 ### Screenshot Category
 
 [To help us design a better Firefox Rocket Screenshot experience](https://github.com/mozilla-tw/Rocket/issues/1987), with v3.1, we will start to collect the category of your screenshots based on the URL you took the screenshots on. [The actual URL will not be shared and they will be categorized](https://github.com/mozilla-tw/Rocket/blob/master/app/src/main/assets/screenshots-mapping.json) into these categories only:
