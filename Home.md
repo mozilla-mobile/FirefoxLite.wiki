@@ -21,7 +21,7 @@
 | Gede | Lite 1.0  | Oct22 | NA  | Oct23  | Oct26  | internal | Nov1 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/37) |
 | Hallasan | TBD  | Oct29 | Nov1  | Nov7 | Nov8  | Nov9 | Nov12 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/38) |
 | Isarog | TBD  | Nov12 | Nov15  | Nov21 | Nov22  | Nov23 | Nov26 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/39) |
-| Jampayang | TBD  | Nov26 | Dec6  | Dec12 | Dec13  | Dec14 | Dec17 | [backlog] |
+| Jampayang | TBD  | Nov26 | Dec6  | Dec12 | Dec13  | Dec14 | Dec17 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/40) |
 | K2 | TBD  | Dec17 | De20  | Dec26 | Dec27  | Dec28 | Dec31 | [backlog] |
 
 Note: date/time is by UTC+8 EOD
