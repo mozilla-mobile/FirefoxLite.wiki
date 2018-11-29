@@ -20,7 +20,7 @@
 | Fuji-san | 3.5  | Oct8 | Oct11  | Oct17  | Oct18  | internal | internal | [backlog](https://github.com/mozilla-tw/Rocket/milestone/36) |
 | Gede | Lite 1.0  | Oct22 | NA  | Oct23  | Oct26  | internal | Nov1 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/37) |
 | Hallasan | Lite 1.0.1  | Oct29 | Nov1  | Nov7 | Nov8  | ~Nov9~Nov16 | ~Nov12~won't ship | [backlog](https://github.com/mozilla-tw/Rocket/milestone/38) |
-| Isarog | TBD  | Nov12 | Nov15  | Nov21 | Nov22  | Nov23 | Nov26 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/39) |
+| Isarog | Lite 1.0.2/1.0.3  | Nov12 | Nov15  | Nov21 | Nov22  | v1.0.2 on Nov23; v1.0.3 on Nov28 | ~Nov26~ | [backlog](https://github.com/mozilla-tw/Rocket/milestone/39) |
 | Jampayang | TBD  | Nov26 | Dec6  | Dec12 | Dec13  | Dec14 | Dec17 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/40) |
 | K2 | TBD  | Dec17 | De20  | Dec26 | Dec27  | Dec28 | Dec31 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/41) |
 
