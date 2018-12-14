@@ -1,5 +1,5 @@
 # Getting the build
-* [Google Play: Firefox Rocket](https://play.google.com/store/apps/details?id=org.mozilla.rocket)
+* [Google Play: Firefox Lite](https://play.google.com/store/apps/details?id=org.mozilla.rocket)
 * [Download APKs](https://github.com/mozilla-tw/Rocket/releases)
 # Release Schedule 2018
 ## April ~ July   
