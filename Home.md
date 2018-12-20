@@ -2,7 +2,9 @@
 * [Google Play: Firefox Lite](https://play.google.com/store/apps/details?id=org.mozilla.rocket)
 * [Download APKs](https://github.com/mozilla-tw/Rocket/releases)
 
-## [2018 Releases](https://github.com/mozilla-tw/Rocket/wiki/2018-Releases)
+# Release Schedule
+* [Upcoming Releases](https://github.com/mozilla-tw/Rocket/wiki/Release-Schedule)
+* [2018 Releases](https://github.com/mozilla-tw/Rocket/wiki/2018-Releases)
 # Triage criteria
 ## Definition of severity
 ### S1 
