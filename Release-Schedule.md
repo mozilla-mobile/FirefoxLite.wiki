@@ -10,7 +10,10 @@
 | Qbatta  | TBD  | Mar18 | Mar21 | Mar27  | Mar28  | Mar29 | Apr1  | [backlog] |
 | Ragang  | TBD  | Apr1 | Apr3 | Apr10  | Apr11  | Apr12 | Apr15  | [backlog] |
 | Semeru  | TBD  | Apr15 | Apr18 | Apr24  | Apr25  | Apr26 | Apr29  | [backlog] |
-
+| Tambuyukon  | TBD  | Apr29 | May2 | May8  | May9 | May10 | May13  | [backlog] |
+| Ugo  | TBD  | May13 | May16 | May22  | May23 | May24 | May27  | [backlog] |
+| Vercenik  | TBD  | May27 | May30 | June5  | June6 | June10 | TBD  | [backlog] |
+| Washiba Dake| TBD  | June10 | June13 | June26  | June27 | June28 | July1  | [backlog] |
 
 Note: date/time is by UTC+8 EOD
 # Previous Releases 
