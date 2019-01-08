@@ -2,7 +2,7 @@
 # 2019 1st-half   
 | Sprint  | Release  | Begin | String freeze | L10n Due | RC | Open beta | Production | Sprint backlog |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
-| Lhotse | TBD | Jan2 | Jan3  | Jan9  | Jan10  | Jan11  | Jan14  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/42) |
+| Lhotse | 1.0.7/1.0.8 | Jan2 | Jan3  | Jan9  | Jan10  | Jan11  | ~Jan14~  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/42) |
 | Makalu | TBD  | Jan14 | Jan17  | Jan23  | Jan24  | Jan25 | Jan28  | [backlog] |
 | Noshaq | TBD  | Jan28 | Jan31  | Feb13  | Feb14  | Feb15 | Feb18  | [backlog] |
 | Ontake | TBD  | Feb18 | Feb21  | Feb27  | Mar4  | TBD | TBD  | [backlog] |
