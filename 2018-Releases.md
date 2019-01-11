@@ -18,6 +18,6 @@
 | Hallasan | Lite 1.0.1  | Oct29 | Nov1  | Nov7 | Nov8  | ~Nov9~Nov16 | ~Nov12~won't ship | [backlog](https://github.com/mozilla-tw/Rocket/milestone/38) |
 | Isarog | Lite 1.0.2/1.0.3  | Nov12 | Nov15  | Nov21 | Nov22  | v1.0.2 on Nov23; v1.0.3 on Nov28 | ~Nov26~ v1.0.3 Dec5(halted on Dec8)| [backlog](https://github.com/mozilla-tw/Rocket/milestone/39) |
 | Jampayang | 1.0.4/1.0.5/1.0.6  | Nov26 | Dec6  | Dec12 | Dec13  | ~Dec14~Dec18 | ~Dec17~Dec22(1.0.6) | [backlog](https://github.com/mozilla-tw/Rocket/milestone/40) |
-| K2 | 1.0.7/1.0.8  | Dec17 | De20  | Dec26 | Dec27  | Dec28, 1.0.8 on 2019Jan10 | ~Dec31~TBD | [backlog](https://github.com/mozilla-tw/Rocket/milestone/41) |
+| K2 | 1.0.7/1.0.8  | Dec17 | De20  | Dec26 | Dec27  | Dec28, 1.0.8 on 2019Jan10 | ~Dec31~2019Jan11 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/41) |
 
 Note: date/time is by UTC+8 EOD
