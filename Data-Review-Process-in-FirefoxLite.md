@@ -1,6 +1,6 @@
-## Data Review Process in Rocket
+## Data Review Process in FirefoxLite
 We have [Forms for Firefox Data Collection Review Process](https://github.com/mozilla/data-review) for all Mozilla products.
-Since Rocket is an experimental product and only target regional users, we'll take a little bit different approach in Rocket.
+Since FirefoxLite is an experimental product and only target regional users, we'll take a little bit different approach in FirefoxLite.
 For every data review request, we'll review them internally (we used to request data review from data stewards)
 
 ## All data collection requests should 
