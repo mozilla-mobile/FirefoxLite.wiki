@@ -1,10 +1,10 @@
 # Getting the build
 * [Google Play: Firefox Lite](https://play.google.com/store/apps/details?id=org.mozilla.rocket)
-* [Download APKs](https://github.com/mozilla-tw/Rocket/releases)
+* [Download APKs](https://github.com/mozilla-tw/FirefoxLite/releases)
 
 # Release Schedule
-* [Upcoming Releases](https://github.com/mozilla-tw/Rocket/wiki/Release-Schedule)
-* [2018 Releases](https://github.com/mozilla-tw/Rocket/wiki/2018-Releases)
+* [Upcoming Releases](https://github.com/mozilla-tw/FirefoxLite/wiki/Release-Schedule)
+* [2018 Releases](https://github.com/mozilla-tw/FirefoxLite/wiki/2018-Releases)
 # Triage criteria
 ## Definition of severity
 ### S1 
@@ -32,7 +32,7 @@
 * Actual Result (incl. Video or screenshot)
 * Expected Result (incl. Video or screenshot)
 * Reproduction rate, IsIt Regression?
-* Rocket version, Device name
+* FirefoxLite version, Device name
 * Android/WebView version
 * Additional info: for instance, 3rd party app's behavior on the same website
 
