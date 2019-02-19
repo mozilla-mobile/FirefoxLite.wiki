@@ -4,7 +4,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
 | Lhotse | INTERNAL | Jan2 | Jan3  | Jan9  | Jan10  | ~Jan11~Internal  | ~Jan14~Internal | [backlog](https://github.com/mozilla-tw/Rocket/milestone/42) |
 | Makalu | v1.0.10/v1.0.11  | Jan14 | Jan17  | Jan23  | Jan24  | Jan25 | ~Jan28~Feb11/Feb13 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/43) |
-| Noshaq | v1.1.0  | Jan28 | Jan31  | Feb13  | Feb14  | Feb15 | Feb18  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/44) |
+| Noshaq | v1.1.0/v1.1.1  | Jan28 | Jan31  | Feb13  | Feb14  | Feb15 | ~Feb18~  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/44) |
 | Ontake | TBD  | Feb18 | Feb21  | Feb27  | Feb27  | Mar4 | Mar6  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/45) |
 | Pinatubo | TBD  | Mar4 | Mar7  | Mar13  | Mar14  | Mar15 | Mar18  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/46) |
 | Qbatta  | TBD  | Mar18 | Mar21 | Mar27  | Mar28  | Mar29 | Apr1  | [backlog] |
