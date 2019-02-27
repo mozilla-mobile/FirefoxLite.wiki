@@ -7,7 +7,7 @@
 | Noshaq | v1.1.0/v1.1.1  | Jan28 | Jan31  | Feb13  | Feb14  | Feb15 | ~Feb18~  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/44) |
 | Ontake | TBD  | Feb18 | Feb21  | Feb27  | Feb27  | Mar4 | Mar6  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/45) |
 | Pinatubo | TBD  | Mar4 | Mar7  | Mar13  | Mar14  | Mar15 | Mar18  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/46) |
-| Qbatta  | TBD  | Mar18 | Mar21 | Mar27  | Mar28  | Mar29 | Apr1  | [backlog] |
+| Qbatta  | TBD  | Mar18 | Mar21 | Mar27  | Mar28  | Mar29 | Apr1  | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/47) |
 | Ragang  | TBD  | Apr1 | Apr3 | Apr10  | Apr11  | Apr12 | Apr15  | [backlog] |
 | Semeru  | TBD  | Apr15 | Apr18 | Apr24  | Apr25  | Apr26 | Apr29  | [backlog] |
 | Tambuyukon  | TBD  | Apr29 | May2 | May8  | May9 | May10 | May13  | [backlog] |
