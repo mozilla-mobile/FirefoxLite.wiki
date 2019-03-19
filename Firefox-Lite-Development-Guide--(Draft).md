@@ -1,6 +1,14 @@
 ## Overview
 Welcome to Firefox Lite development! We are happy to have you with us. This guide gives you the idea of our development guideline like naming convention, cooperation workflow etc. If not listed, just align standard Java/Android conventions (lint should handle most of the cases). Below document is for Java code.
 
+## UI Testing Guideline
+* Use Robo pattern or reuse AndroidUtil methods.  Don't use new `onView(withId(...))` check unless there's a good reason.
+* If you find duplicate view Ids, modify the production code to make `withId` check easier.
+* `Thread.sleep(...)` is only allowed in `ScreengrabOnly`tests since we haven't found a way to make Screengrab work with IdlingResource.
+* Only create new IdlingResource if you really need it. And besure to register/unregister within one method call so you other tests won't be affected.
+* Rollback the state you've modified in the test. So later tests won't be affected.
+* Some production code uses `View.Animation` api or Lottie hence it won't work with Espresso (Animation will still play). Modify production code by using `Animator` api or use `Inject.java` to work around the issue.
+
 
 ## Naming Conventions
 * Class variable: Start from lower case and no prefix (e.g. m/s)
