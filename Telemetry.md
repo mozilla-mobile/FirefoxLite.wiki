@@ -25,6 +25,8 @@ Firefox Rocket creates and tries to send a "core" ping whenever the app goes to 
 
 In addition to the core ping an event ping for UI telemetry is generated and sent as soon as the app is sent to the background. The event ping contains [**_a list of events_**](https://github.com/mozilla-tw/Rocket/blob/master/docs/events.md) with [**_format_**](https://firefox-source-docs.mozilla.org/toolkit/components/telemetry/telemetry/collection/events.html). All the telemetry mechanism is leverage from the library [telemetry-android](https://github.com/mozilla-mobile/telemetry-android) which is also been used in [Firefox Focus for Android](https://github.com/mozilla-mobile/focus-android).
 
+After [issue 3179](../../issues/3179), when users click on Top Sites, if they are preset by Mozilla, we'll collect the name of the Top Site so we can understand how useful our default Top Sites are.
+
 ## Settings
 
 As part of the event ping the most recent state of the user's setting is sent. [See the full list](https://github.com/mozilla-tw/Rocket/blob/master/app/src/main/java/org/mozilla/focus/telemetry/TelemetryWrapper.kt#L1887). Default values in **bold**:
