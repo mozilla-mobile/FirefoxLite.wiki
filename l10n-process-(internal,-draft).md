@@ -7,8 +7,8 @@ prepare environment:
 routine:
 - merge string pull request. [example](https://github.com/mozilla-tw/FirefoxLite/pull/3405)
 - in project root, run `git checkout master && git pull`
-- run [check_translations.py](https://github.com/mozilla-tw/FirefoxLite/blob/master/tools/l10n/check_translations.py) 
-- run [export-strings.sh](https://github.com/mozilla-tw/FirefoxLite/blob/master/tools/l10n/export-strings.sh)
+- run [python ./tools/l10n/check_translations.py](https://github.com/mozilla-tw/FirefoxLite/blob/master/tools/l10n/check_translations.py) 
+- run [./tools/l10n/export-strings.sh](https://github.com/mozilla-tw/FirefoxLite/blob/master/tools/l10n/export-strings.sh)
 - 'cd l10n-repo'
 - 'git push yourRemoteNameForL10n'
 - create a pull request [example](https://github.com/mozilla-l10n/zerda-android-l10n/pull/39)
