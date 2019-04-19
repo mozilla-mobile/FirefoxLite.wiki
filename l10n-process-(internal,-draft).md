@@ -1,4 +1,5 @@
 prepare environment:
+- If it's your first time do so, install python packages by `pip install -r tools/l10n/andorid2po/requirements.txt`
 - Fork `https://github.com/mozilla-l10n/zerda-android-l10n/` to your Github account(e.g. `https://github.com/your_account/zerda-android-l10n/ `
 - Fork Lite
 - `cd l10n-repo`
