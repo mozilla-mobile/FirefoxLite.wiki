@@ -43,7 +43,7 @@ As part of the event ping the most recent state of the user's setting is sent. [
 | Learn more on Turbo Mode       | learn_more                      |  
 | Give Feedback                  | pref_give_feedback              |  
 | Share with friends             | pref_share_with_friends         |  
-
+| Adjust Token .                 | pref_key_s_tracker_token        | campaign id ex. 6xcds3 /f8c4ad
 (*) An **empty string** value indicates "System Default" locale is selected.
 
 
