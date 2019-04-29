@@ -4,6 +4,7 @@
 
 ## Setup
 - fork https://github.com/mozilla/telemetry-streaming. it's location is [DATA-REPO-PATH]
+- Get Firefox Lite source code and launch Android Studio to clean compile source code
 
 ## Steps:
 - in project root
