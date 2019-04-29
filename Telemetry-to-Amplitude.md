@@ -7,7 +7,7 @@
 
 ## Steps:
 - in project root
-- run `[python ./tools/metrics/amplitude_csv2schema.py ./components/service/telemetry-compiler/app/build/amplitude.csv](https://github.com/mozilla-tw/FirefoxLite/blob/master/tools/metrics/amplitude_csv2schema.py) > [DATA-REPO-PATH]/configs/rocket_android_events_schemas.json` to write the new mapping to the json file.
+- run `python ./tools/metrics/amplitude_csv2schema.py ./app/build/amplitude.csv > [DATA-REPO-PATH]/configs/rocket_android_events_schemas.json` to write the new mapping to the json file.
 
 - Create a new PR to the data team's repo [Sample PR](https://github.com/mozilla/telemetry-streaming/pull/230)
 - Ask Frank from the data team to merge.
