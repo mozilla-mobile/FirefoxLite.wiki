@@ -1,19 +1,19 @@
 
 # 2019 1st-half   
-| Sprint  | Release  | Begin | String freeze  | RC | Open beta | Production | Sprint backlog |
+| Sprint  | Release  | Begin | String freeze | L10n Due | RC | Open beta | Production | Sprint backlog |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |------------- |
-| Lhotse | INTERNAL | Jan2 | Jan3   | Jan10  | ~Jan11~Internal  | ~Jan14~Internal | [backlog](https://github.com/mozilla-tw/Rocket/milestone/42) |
-| Makalu | v1.0.10/v1.0.11  | Jan14 | Jan17   | Jan24  | Jan25 | ~Jan28~Feb11/Feb13 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/43) |
-| Noshaq | v1.1.0/v1.1.1/v1.1.2/v1.1.3  | Jan28 | Jan31  | Feb14  | Feb15 | ~Feb18~Feb25 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/44) |
-| Ontake | v1.1.4  | Feb18 | Feb21   | Feb27  | Mar4 | ~Mar6~Mar7  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/45) |
-| Pinatubo | v1.2.0/v1.2.1 | Mar4 | Mar7  | Mar14  | Mar15 | Mar18 (Mar25 v1.2.1)  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/46) |
-| Qbatta  | v1.3.0/v1.3.1  | Mar18 | Mar21  | Mar28  | Mar29 | Apr1 (April2 v1.3.1) | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/47) |
-| Ragang  | v1.4.0  | Apr1 | Apr3  | Apr11  | Apr12 | Apr15  | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/48) |
-| Semeru  | v1.5.0/v1.5.1  | Apr15| Apr24  | Apr25  | Apr26/May2 (v1.5.1) |   | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/49) |
-| Tambuyukon  | TBD  | Apr29 | May2   | May9 | May10 | May13  | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/50) |
-| Ugo  | TBD  | May13 | May16  | May23 | May24 | May27  | [backlog] |
-| Vercenik  | TBD  | May27 | May30 | June6 | June6 | June10  | [backlog] |
-| Washiba Dake| TBD  | June10 | June13   | June27 | June28 | July1  | [backlog] |
+| Lhotse | INTERNAL | Jan2 | Jan3  | Jan9  | Jan10  | ~Jan11~Internal  | ~Jan14~Internal | [backlog](https://github.com/mozilla-tw/Rocket/milestone/42) |
+| Makalu | v1.0.10/v1.0.11  | Jan14 | Jan17  | Jan23  | Jan24  | Jan25 | ~Jan28~Feb11/Feb13 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/43) |
+| Noshaq | v1.1.0/v1.1.1/v1.1.2/v1.1.3  | Jan28 | Jan31  | Feb13  | Feb14  | Feb15 | ~Feb18~Feb25 | [backlog](https://github.com/mozilla-tw/Rocket/milestone/44) |
+| Ontake | v1.1.4  | Feb18 | Feb21  | Feb27  | Feb27  | Mar4 | ~Mar6~Mar7  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/45) |
+| Pinatubo | v1.2.0/v1.2.1 | Mar4 | Mar7  | Mar13  | Mar14  | Mar15 | Mar18 (Mar25 v1.2.1)  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/46) |
+| Qbatta  | v1.3.0/v1.3.1  | Mar18 | Mar21 | Mar27  | Mar28  | Mar29 | Apr1 (April2 v1.3.1) | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/47) |
+| Ragang  | v1.4.0  | Apr1 | Apr3 | Apr10  | Apr11  | Apr12 | Apr15  | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/48) |
+| Semeru  | v1.5.0/v1.5.1  | Apr15 | Apr18 | Apr24  | Apr25  | Apr26/May2 (v1.5.1) |   | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/49) |
+| Tambuyukon  | TBD  | Apr29 | May2 | May8  | May9 | May10 | May13  | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/50) |
+| Ugo  | TBD  | May13 | May16 | May22  | May23 | May24 | May27  | [backlog] |
+| Vercenik  | TBD  | May27 | May30 | June5  | June6 | June6 | June10  | [backlog] |
+| Washiba Dake| TBD  | June10 | June13 | June26  | June27 | June28 | July1  | [backlog] |
 
 Note: date/time is by UTC+8 EOD
 # Previous Releases 
