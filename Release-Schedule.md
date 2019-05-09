@@ -9,7 +9,7 @@
 | Pinatubo | v1.2.0/v1.2.1 | Mar4 | Mar7  | Mar13  | Mar14  | Mar15 | Mar18 (Mar25 v1.2.1)  | [backlog](https://github.com/mozilla-tw/Rocket/milestone/46) |
 | Qbatta  | v1.3.0/v1.3.1  | Mar18 | Mar21 | Mar27  | Mar28  | Mar29 | Apr1 (April2 v1.3.1) | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/47) |
 | Ragang  | v1.4.0  | Apr1 | Apr3 | Apr10  | Apr11  | Apr12 | Apr15  | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/48) |
-| Semeru  | v1.5.0/v1.5.1  | Apr15 | Apr18 | Apr24  | Apr25  | Apr26/May2 (v1.5.1) |   | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/49) |
+| Semeru  | v1.5.0/v1.5.1  | Apr15 | Apr18 | Apr24  | Apr25  | Apr26/May2 (v1.5.1) | May2  | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/49) |
 | Tambuyukon  | TBD  | Apr29 | May2 | May8  | May9 | May10 | May13  | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/50) |
 | Ugo  | TBD  | May13 | May16 | May22  | May23 | May24 | May27  | [backlog] |
 | Vercenik  | TBD  | May27 | May30 | June5  | June6 | June6 | June10  | [backlog] |
