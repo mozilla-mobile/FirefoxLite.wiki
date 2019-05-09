@@ -5,7 +5,9 @@ Welcome to Firefox Lite development! We are happy to have you with us. This guid
 * [Good first bugs](https://github.com/mozilla-tw/FirefoxLite/labels/help%20wanted)
 * Commit message style: `Closes #BugNumber - Capital case describe your bug`
 * Mailing list: mozilla-asia-products@googlegroups.com
- 
+
+## Filing your PR with UI testing
+* To save build time, UI test won't always execute for every PR. If you want your PR tested with UI tests before landing, you can file another PR to ui_fullcheck (instead of master). With it, your patches will be executed with all UI tests. 
 
 ## UI Testing Guideline
 * Use Robo pattern or reuse AndroidUtil methods.  Don't use new `onView(withId(...))` check unless there's a good reason.
