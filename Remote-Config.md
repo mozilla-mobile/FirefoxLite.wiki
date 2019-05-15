@@ -1,3 +1,5 @@
+# Parameters
+
 | Key                               | Value Type |
 |-----------------------------------|------------|
 | rate_app_dialog_threshold         | Long       |
@@ -22,7 +24,37 @@
 | str_share_app_dialog_title        | String     |
 | str_share_app_dialog_content      | String     |
 | str_share_app_dialog_msg          | String     |
-| str_bottom_bar_items              | JSON       |
-| str_menu_bottom_bar_items         | JSON       |
+| str_bottom_bar_items              | [JSON](#str_bottom_bar_items-and-str_menu_bottom_bar_items)       |
+| str_menu_bottom_bar_items         | [JSON](#str_bottom_bar_items-and-str_menu_bottom_bar_items)       |
+
+# JSON Format
+
+#### `str_bottom_bar_items` and `str_menu_bottom_bar_items`
+Sample Json:
+```javascript
+[
+    { "type":0 },
+    { "type":1 },
+    { "type":2 },
+    { "type":3 },
+    { "type":4 }
+]
+```
+
+*Item size needs to be 5*
+
+| variable | value options           |
+|----------|-------------------------|
+| type     |  Tab Counter: `0` <br> Menu: `1` <br> New Tab: `2` <br> Search: `3` <br> Capture: `4` <br> Pin Shortcut: `5` <br> Bookmark: `6` <br> Refresh: `7` <br> Share: `8` <br> Forward: `9` |
 
 
+#### `life_feed_providers`
+TODO
+
+
+#### `str_e_commerce_shoppinglinks`
+TODO
+
+
+#### `str_e_commerce_coupons`
+TODO
