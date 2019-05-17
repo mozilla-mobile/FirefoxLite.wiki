@@ -139,7 +139,7 @@ Sample Json:
 | source       | String(`bukalapak,tokopedia`) |
 | feed         | String(`banner,list`) |
 | name         | String |
-| img          | String |
+| img          | URL |
 | url          | URL |
 | end          | String |
 | active       | String |
