@@ -14,9 +14,9 @@
 | first_launch_timer_minutes        | Long       |
 | first_launch_notification_message | String     |
 | enable_life_feed                  | Boolean    |
-| life_feed_providers               | JSON       |
-| str_e_commerce_shoppinglinks      | JSON       |
-| str_e_commerce_coupons            | JSON       |
+| life_feed_providers               | [JSON](#life_feed_providers)       |
+| str_e_commerce_shoppinglinks      | [JSON](#str_e_commerce_shoppinglinks)       |
+| str_e_commerce_coupons            | [JSON](#str_e_commerce_coupons)       |
 | str_coupon_banner_manifest        | URL        |
 | rate_app_dialog_text_positive     | String     |
 | rate_app_dialog_text_negative     | String     |
