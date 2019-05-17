@@ -49,8 +49,30 @@ Sample Json:
 
 
 #### `life_feed_providers`
-TODO
+Sample Json:
+```javascript
+[
+   {
+      "name":"News Source A",
+      "type":"news",
+      "url":"http://sample-url",
+      "enable":true
+   },
+   {
+      "name":"News Source B",
+      "type":"news",
+      "url":"http://sample-url-2",
+      "enable":true
+   }
+]
+```
 
+| variable | value options           |
+|----------|-------------------------|
+| name     | String |
+| type     | String |
+| url      | URL |
+| enable   | Boolean |
 
 #### `str_e_commerce_shoppinglinks`
 TODO
