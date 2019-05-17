@@ -55,13 +55,13 @@ Sample Json:
    {
       "name":"News Source A",
       "type":"news",
-      "url":"http://sample-url",
+      "url":"https://sample-url-1",
       "enable":true
    },
    {
       "name":"News Source B",
       "type":"news",
-      "url":"http://sample-url-2",
+      "url":"https://sample-url-2",
       "enable":true
    }
 ]
@@ -75,8 +75,71 @@ Sample Json:
 | enable   | Boolean |
 
 #### `str_e_commerce_shoppinglinks`
-TODO
+Sample Json:
+```javascript
+[
+   {
+      "source":"bukalapak",
+      "name":"Name 1",
+      "img":"image_1",
+      "url":"https://sample-url-1"
+   },
+   {
+      "source":"tokopedia",
+      "name":"Name 2",
+      "img":"image_2",
+      "url":"https://sample-url-2"
+   }
+]
+```
 
+| variable | value options           |
+|----------|-------------------------|
+| source   | String(`bukalapak,tokopedia`) |
+| name     | String |
+| img      | String |
+| url      | URL |
 
 #### `str_e_commerce_coupons`
-TODO
+Sample Json:
+```javascript
+[
+   {
+      "id":"2019042901",
+      "category":"coupons",
+      "subcategory":"limited-time",
+      "source":"bukalapak",
+      "feed":"banner",
+      "name":"Name 1",
+      "img":"https://image-url-1",
+      "url":"https://sample-url-1",
+      "end":1577707200000,
+      "active":true
+   },
+   {
+      "id":"2019042901",
+      "category":"product",
+      "subcategory":"smartphones",
+      "source":"tokopedia",
+      "feed":"list",
+      "name":"Name 2",
+      "img":"https://image-url-2",
+      "url":"https://sample-url-2",
+      "end":1577900000000,
+      "active":true
+   }
+]
+```
+
+| variable     | value options       |
+|--------------|---------------------|
+| id           | String |
+| category     | String(`product,coupons`) |
+| subcategory  | String(`smartphones,computer,limited-time,credit-card`) |
+| source       | String(`bukalapak,tokopedia`) |
+| feed         | String(`banner,list`) |
+| name         | String |
+| img          | String |
+| url          | URL |
+| end          | String |
+| active       | String |
