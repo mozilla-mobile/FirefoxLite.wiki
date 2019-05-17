@@ -69,7 +69,7 @@ Sample Json:
 
 | variable | value options           |
 |----------|-------------------------|
-| name     | String |
+| name     | String(Newspoint) |
 | type     | String |
 | url      | URL |
 | enable   | Boolean |
