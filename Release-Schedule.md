@@ -10,7 +10,7 @@
 | Qbatta  | v1.3.0/v1.3.1  | Mar18 | Mar21 | Mar27  | Mar28  | Mar29 | Apr1 (April2 v1.3.1) | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/47) |
 | Ragang  | v1.4.0  | Apr1 | Apr3 | Apr10  | Apr11  | Apr12 | Apr15  | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/48) |
 | Semeru  | v1.5.0/v1.5.1  | Apr15 | Apr18 | Apr24  | Apr25  | Apr26/May2 (v1.5.1) | May2  | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/49) |
-| Tambuyukon  | v1.6.0  | Apr29 | May2 | May8  | May9 | May10 | May13  | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/50) |
+| Tambuyukon  | v1.6.0/v1.6.1  | Apr29 | May2 | May8  | May9 | May10/May17 (v1.6.1) | ~May13~  | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/50) |
 | Ugo  | TBD  | May13 | May16 | May22  | May23 | May24 | May31  | [backlog](https://github.com/mozilla-tw/FirefoxLite/milestone/51) |
 | Vercenik  | TBD  | June3 | June6 | June12  | June13 | June14 | June17  | [backlog] |
 | Washiba Dake| TBD  | June17 | June27 | July3| July4 | July5 | July8  | [backlog] |
