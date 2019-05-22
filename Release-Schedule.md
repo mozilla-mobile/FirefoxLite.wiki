@@ -22,7 +22,11 @@ Note: date/time is by UTC+8 EOD
 # 2019 2nd-half   
 | Sprint | Begin | RC | Beta | Sprint backlog | Version |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| X | ------------- | ------------- | ------------- | [backlog] | TBD | 
+| Xian Peng | July8 | July18 | July19 | [backlog] | TBD | 
+| Yushan | July22 | Aug1 | Aug2 | [backlog] | TBD | 
+| Zamok | Aug5 | Aug15 | Aug16 | [backlog] | TBD | 
+| Acho | Aug19 | Aug29 | Aug30 | [backlog] | TBD | 
+| Balatukan | Sep2 | Sep12 | *Sep12 | [backlog] | TBD | 
 
 Note: L10n due is one calendar day before RC
 date/time is by UTC+8 EOD
