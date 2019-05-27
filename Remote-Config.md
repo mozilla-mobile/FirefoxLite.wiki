@@ -50,7 +50,7 @@ Sample Json:
 
 Notes:
 * `str_bottom_bar_items` only support `Tab Counter` and `Menu` for the item positions `0` and `4`
-* `str_private_bottom_bar_items` has not supported `Tab Counter`, `Menu`, `New Tab`, `Capture`, `Bookmark`
+* `str_private_bottom_bar_items` has not supported `Tab Counter`, `Menu`, `New Tab`, `Capture` and `Bookmark`
 
 #### `life_feed_providers`
 Sample Json:
