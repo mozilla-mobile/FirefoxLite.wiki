@@ -49,6 +49,7 @@ Sample Json:
 | type     |  Tab Counter: `0` <br> Menu: `1` <br> New Tab: `2` <br> Search: `3` <br> Capture: `4` <br> Pin Shortcut: `5` <br> Bookmark: `6` <br> Refresh: `7` <br> Share: `8` <br> Forward: `9` <br> Private Home: `10` <br> Delete Tab: `11` <br> Tracker: `12` |
 
 Notes:
+* Can not contain duplicate items
 * `str_bottom_bar_items` only support `Tab Counter` and `Menu` for the item positions `0` and `4`
 * `str_bottom_bar_items` and `str_menu_bottom_bar_items` has not supported `Private Home`, `Delete Tab` and `Tracker`
 * `str_private_bottom_bar_items` has not supported `Tab Counter`, `Menu`, `New Tab`, `Capture` and `Bookmark`
