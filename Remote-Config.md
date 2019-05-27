@@ -49,8 +49,8 @@ Sample Json:
 | type     |  Tab Counter: `0` <br> Menu: `1` <br> New Tab: `2` <br> Search: `3` <br> Capture: `4` <br> Pin Shortcut: `5` <br> Bookmark: `6` <br> Refresh: `7` <br> Share: `8` <br> Forward: `9` <br> Private Home: `10` <br> Delete Tab: `11` <br> Tracker: `12` |
 
 Notes:
-* `str_bottom_bar_items` only support `Menu` and `New Tab` for the item positions `0` and `4`
-* `str_private_bottom_bar_items` has not supported `Menu`, `New Tab`, `Capture`, `Bookmark`
+* `str_bottom_bar_items` only support `Tab Counter` and `Menu` for the item positions `0` and `4`
+* `str_private_bottom_bar_items` has not supported `Tab Counter`, `Menu`, `New Tab`, `Capture`, `Bookmark`
 
 #### `life_feed_providers`
 Sample Json:
