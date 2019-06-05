@@ -24,11 +24,37 @@
 | str_share_app_dialog_title        | String     |
 | str_share_app_dialog_content      | String     |
 | str_share_app_dialog_msg          | String     |
+| str_menu_items                    | [JSON](#str_bottom_bar_items)       |
 | str_bottom_bar_items              | [JSON](#str_bottom_bar_items-str_menu_bottom_bar_items-and-str_private_bottom_bar_items)       |
 | str_menu_bottom_bar_items         | [JSON](#str_bottom_bar_items-str_menu_bottom_bar_items-and-str_private_bottom_bar_items)       |
 | str_private_bottom_bar_items      | [JSON](#str_bottom_bar_items-str_menu_bottom_bar_items-and-str_private_bottom_bar_items)       |
 
 # JSON Format
+
+#### `str_bottom_bar_items`
+Sample Json:
+```javascript
+[
+    { "type":0 },
+    { "type":1 },
+    { "type":2 },
+    { "type":3 },
+    { "type":4 },
+    { "type":5 },
+    { "type":6 },
+    { "type":7 },
+    { "type":8 },
+    { "type":9 },
+    { "type":10 },
+    { "type":11 }
+]
+```
+
+*Item size needs to be 12*
+
+| variable | value options           |
+|----------|-------------------------|
+| type     |  Bookmarks: `0` <br> Downloads: `1` <br> History: `2` <br> Screenshots: `3` <br> Turbo Mode: `4` <br> Private Browsing: `5` <br> Night Mode: `6` <br> Block Image: `7` <br> Find In Page: `8` <br> Clear Cache: `9` <br> Perferences: `10` <br> Exit App: `11` |
 
 #### `str_bottom_bar_items`, `str_menu_bottom_bar_items` and `str_private_bottom_bar_items`
 Sample Json:
