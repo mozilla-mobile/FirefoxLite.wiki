@@ -24,14 +24,14 @@
 | str_share_app_dialog_title        | String     |
 | str_share_app_dialog_content      | String     |
 | str_share_app_dialog_msg          | String     |
-| str_menu_items                    | [JSON](#str_bottom_bar_items)       |
+| str_menu_items                    | [JSON](#str_menu_items)       |
 | str_bottom_bar_items              | [JSON](#str_bottom_bar_items-str_menu_bottom_bar_items-and-str_private_bottom_bar_items)       |
 | str_menu_bottom_bar_items         | [JSON](#str_bottom_bar_items-str_menu_bottom_bar_items-and-str_private_bottom_bar_items)       |
 | str_private_bottom_bar_items      | [JSON](#str_bottom_bar_items-str_menu_bottom_bar_items-and-str_private_bottom_bar_items)       |
 
 # JSON Format
 
-#### `str_bottom_bar_items`
+#### `str_menu_items`
 Sample Json:
 ```javascript
 [
