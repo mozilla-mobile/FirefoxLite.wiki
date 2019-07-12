@@ -4,6 +4,7 @@
 
 # Release Schedule
 * [Upcoming Releases](https://github.com/mozilla-tw/FirefoxLite/wiki/Release-Schedule)
+* [2019 H1 Releases](https://github.com/mozilla-tw/FirefoxLite/wiki/2019-H1-Releases)
 * [2018 Releases](https://github.com/mozilla-tw/FirefoxLite/wiki/2018-Releases)
 # Triage criteria
 ## Definition of severity
