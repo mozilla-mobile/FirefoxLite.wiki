@@ -4,7 +4,7 @@
 * [2019 H1 Releases](https://github.com/mozilla-tw/FirefoxLite/wiki/2019-H1-Releases)
 * [2018 Releases](https://github.com/mozilla-tw/Rocket/wiki/2018-Releases)
 
-# 2019 2nd-half   (TBD)
+# 2019 2nd-half   (Obsolete)
 | Sprint | Begin | RC | Beta | Sprint backlog | Version |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | Xian Peng | July8 | July18 | July19 | [backlog] | TBD | 
