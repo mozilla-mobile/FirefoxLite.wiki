@@ -7,25 +7,39 @@
 * [2019 H1 Releases](https://github.com/mozilla-tw/FirefoxLite/wiki/2019-H1-Releases)
 * [2018 Releases](https://github.com/mozilla-tw/FirefoxLite/wiki/2018-Releases)
 # Triage criteria
-## Definition of severity
-### S1 
-* Key features (or 1st + 2nd level menu features) not  `working as intended
-* Regression from user point of view (Definition of “Regression” is as below)
-* Crashes (repro. rate/impacted user # will be considered during Priority discussion)
-* 5% key performance drop (per current metrics: Cold App Launch time + Web Page Loading)
 
-** What is a regression? Basically, if a functionality worked in a previously released version of software stopped working or is working differently and this difference is not a documented change, it’s a regression.  We don’t take what caused the regression and/or what platform the software was deployed on into consideration when we decide if a bug is a regression. The cause of regression (e.g., code changes) is irrelevant when we discuss how to fix the regression (or not).  
+Github issues should have at least 2 labels :
 
-### S2
-* 3rd and beyond level menu features not working as intended
-* Major visual impact
+* Each Github issue should have one of the 3 labels to specify its priority (we'll treat "no label" = P2, and add the P2 label from time to time):
+  * _**P0**_: you'd rather delay the release the go without this to be fixed/implemented
+  * _**P1**_: you believe it's very important in the near future
+  * _**P2**_: priority TBD but need to keep it in the radar
 
-### S3
-* Minor visual impact
+* Each Github issue should have one of the vertical labels to specify its vertical domain:
+  * _**V-PLATFORM**_
+  * _**V-GAME**_
+  * _**V-TRAVEL**_
+  * _**V-SHOPPING**_
+  * _**V-MSRP**_
+  * _**V-BACKEND**_
 
+# Planning and Development
+Each Github issue can be categorized into the following two types
+###  1. New Feature
+PM submit P0 features (with a corresponding vertical label) to Github and bring them to Grooming, like the way we are doing today
 
+### 2. Others (!=New Feature)
+* for bugs, or reopened features/fixes..., QA will assign the vertical label, plus the "_**need triage**_" label
+* PM keeps reviewing all issues within his/her own vertical and decides if it's P0, P1, or P2
+  * for P0, KEEP "_**need triage**_" and add _**P0**_ (it becomes a P0 "candidate" at this moment)
+  * for others, REMOVE "_**need triage**_" and add either P1 or P2 
+* during triage we'll review and decide if the "P0 candidate" turns into a confirmed P0, which will be followed during Sprint Planning 
 
-### Release blocker: P1 (not necessary S1) will be blockers by default, as a general guideline
+# Testing
+* each CLOSED issue will get one of the 2 labels to mark its testing status:
+
+  * _**Q-verified**_ 
+  * _**Q-no need verification**_
 
 # Reporting issues
 ## Bug template
