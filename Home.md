@@ -8,14 +8,14 @@
 * [2018 Releases](https://github.com/mozilla-tw/FirefoxLite/wiki/2018-Releases)
 # Triage criteria
 
-Github issues should have at least 2 labels :
+Each Github issue has at least 2 labels :
 
-* Each Github issue should have one of the 3 labels to specify its priority (we'll treat "no label" = P2, and add the P2 label from time to time):
+* One of the 3 labels to specify its priority (we'll treat "no label" = P2, and add the P2 label from time to time):
   * _**P0**_: you'd rather delay the release the go without this to be fixed/implemented
   * _**P1**_: you believe it's very important in the near future
   * _**P2**_: priority TBD but need to keep it in the radar
 
-* Each Github issue should have one of the vertical labels to specify its vertical domain:
+* One of the vertical labels to specify its vertical domain:
   * _**V-PLATFORM**_
   * _**V-GAME**_
   * _**V-TRAVEL**_
