@@ -2,7 +2,7 @@
 - If it's your first time do so, install python packages by `pip install -r tools/l10n/android2po/requirements.txt`
 - Fork [zerda-android-l10n](https://github.com/mozilla-l10n/zerda-android-l10n/) to your Github account(e.g. `https://github.com/your_account/zerda-android-l10n/ `
 - Fork Firefox Lite, and enter Firefox Lite root folder `cd FirefoxLite`
-- `git clone https://github.com/your_account/zerda-android-l10n/ l10n-repo`
+- `git clone git@github.com:YOUR_ACCOUNT/zerda-android-l10n.git l10n-repo`
 - `git remote add pontoon git@github.com:mozilla-l10n/zerda-android-l10n.git`
 
 ## routine:
