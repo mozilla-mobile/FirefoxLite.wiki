@@ -4,6 +4,7 @@
 - Fork Firefox Lite, and enter Firefox Lite root folder `cd FirefoxLite`
 - `git clone git@github.com:YOUR_ACCOUNT/zerda-android-l10n.git l10n-repo`
 - `git remote add pontoon git@github.com:mozilla-l10n/zerda-android-l10n.git`
+- Sync your code to latest one
 
 ## routine:
 ### creating pull request for Pontoon
