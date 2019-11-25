@@ -9,6 +9,7 @@
 ## routine:
 ### creating pull request for Pontoon
 Once new strings are ready in Firefox Lite repo, we will file a pull request for [Pontoon](https://pontoon.mozilla.org/projects/firefox-rocket/) to engage community for translation
+- in project root
 - run [python ./tools/l10n/check_translations.py](https://github.com/mozilla-tw/FirefoxLite/blob/master/tools/l10n/check_translations.py) 
 - run [./tools/l10n/export-strings.sh](https://github.com/mozilla-tw/FirefoxLite/blob/master/tools/l10n/export-strings.sh)
 - 'cd l10n-repo'
