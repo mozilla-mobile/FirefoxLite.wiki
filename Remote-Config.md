@@ -28,6 +28,14 @@
 | str_bottom_bar_items              | [JSON](#str_bottom_bar_items-str_menu_bottom_bar_items-and-str_private_bottom_bar_items)       |
 | str_menu_bottom_bar_items         | [JSON](#str_bottom_bar_items-str_menu_bottom_bar_items-and-str_private_bottom_bar_items)       |
 | str_private_bottom_bar_items      | [JSON](#str_bottom_bar_items-str_menu_bottom_bar_items-and-str_private_bottom_bar_items)       |
+| str_content_hub_items      | JSON       |
+| str_content_hub_unread_enabled_items      | JSON       |
+| bool_content_hub_item_text_enabled      | Boolean    |
+| str_top_sites_fixed_items      | JSON       |
+| str_top_sites_default_items      | JSON       |
+| str_logo_man_notification      | JSON       |
+| bool_msrp_enabled      | Boolean    |
+| str_apk_download_link      | URL        |
 
 # JSON Format
 
@@ -56,6 +64,7 @@ Sample Json:
 |----------|-------------------------|
 | type     |  Bookmarks: `0` <br> Downloads: `1` <br> History: `2` <br> Screenshots: `3` <br> Turbo Mode: `4` <br> Private Browsing: `5` <br> Night Mode: `6` <br> Block Image: `7` <br> Find In Page: `8` <br> Clear Cache: `9` <br> Perferences: `10` <br> Exit App: `11` |
 
+<br>
 #### `str_bottom_bar_items`, `str_menu_bottom_bar_items` and `str_private_bottom_bar_items`
 Sample Json:
 ```javascript
@@ -80,6 +89,7 @@ Notes:
 * `str_bottom_bar_items` and `str_menu_bottom_bar_items` has not supported `Private Home`, `Delete Tab` and `Tracker`
 * `str_private_bottom_bar_items` has not supported `Tab Counter`, `Menu`, `New Tab`, `Capture` and `Bookmark`
 
+<br>
 #### `life_feed_providers`
 Sample Json:
 ```javascript
@@ -106,6 +116,7 @@ Sample Json:
 | url      | URL |
 | enable   | Boolean |
 
+<br>
 #### `str_e_commerce_shoppinglinks`
 Sample Json:
 ```javascript
@@ -132,6 +143,7 @@ Sample Json:
 | img      | String |
 | url      | URL |
 
+<br>
 #### `str_e_commerce_coupons`
 Sample Json:
 ```javascript
@@ -175,3 +187,162 @@ Sample Json:
 | url          | URL |
 | end          | String |
 | active       | String |
+
+<br>
+#### `str_content_hub_items `, `str_content_hub_unread_enabled_items `
+Sample Json:
+```javascript
+[
+    { "type":1 },
+    { "type":2 },
+    { "type":3 },
+    { "type":4 }
+]
+```
+
+*Item size can be [0-4]*
+
+| variable | value options           |
+|----------|-------------------------|
+| type     |  Travel: `1` <br> Shopping: `2` <br> News: `3` <br> Games: `4` 
+
+<br>
+#### `str_top_sites_fixed_items `
+Sample Json:
+```javascript
+[
+  {
+    "id": -100,
+    "url": "https://www.google.com/?q\u003dFixed%201",
+    "title": "Remote1",
+    "favicon": "ic_amazon.png",
+    "viewCount": 0
+  },
+  {
+    "id": -101,
+    "url": "https://www.google.com/?q\u003dFixed%202",
+    "title": "Remote2",
+    "favicon": "ic_amazon.png",
+    "viewCount": 0
+  },
+  {
+    "id": -102,
+    "url": "https://www.google.com/?q\u003dFixed%203",
+    "title": "Remote3",
+    "favicon": "ic_amazon.png",
+    "viewCount": 0
+  },
+  {
+    "id": -103,
+    "url": "https://www.google.com/?q\u003dFixed%204",
+    "title": "Remote4",
+    "favicon": "ic_amazon.png",
+    "viewCount": 0
+  }
+]
+```
+
+*Item size needs to be 4*
+
+| variable     | value options       | note |
+|--------------|---------------------|------|
+| id           | Integer(`-100,-101,-102,-103`) | no need to change |
+| url     | URL | |
+| title  | String | |
+| favicon       | String(`ic_amazon.png,ic_kkday.webp, etc...`) | optional |
+| viewCount         | Integer(`0`) | no need to change |
+
+
+<br>
+#### `str_top_sites_default_items `
+Sample Json:
+```javascript
+[
+  {
+    "id": -1,
+    "url": "https://m.youtube.com/",
+    "title": "RemoteDefault",
+    "viewCount": 20
+  },
+  {
+    "id": -2,
+    "url": "https://m.facebook.com/",
+    "title": "RemoteDefault",
+    "viewCount": 18
+  },
+  {
+    "id": -3,
+    "url": "https://www.wikipedia.org/",
+    "title": "RemoteDefault",
+    "favicon": "ic_wikipedia.png",
+    "viewCount": 16
+  },
+  {
+    "id": -4,
+    "url": "https://mobile.twitter.com",
+    "title": "RemoteDefault",
+    "favicon": "ic_twitter.png",
+    "viewCount": 14
+  },
+  {
+    "id": -5,
+    "url": "https://www.instagram.com/",
+    "title": "RemoteDefault",
+    "favicon": "ic_instagram.png",
+    "viewCount": 12
+  },
+  {
+    "id": -6,
+    "url": "https://www.reddit.com/",
+    "title": "RemoteDefault",
+    "favicon": "ic_reddit.png",
+    "viewCount": 10
+  },
+  {
+    "id": -7,
+    "url": "https://www.linkedin.com/",
+    "title": "RemoteDefault",
+    "favicon": "ic_linkedin.png",
+    "viewCount": 8
+  },
+  {
+    "id": -8,
+    "url": "https://www.ebay.com",
+    "title": "RemoteDefault",
+    "favicon": "ic_ebay.png",
+    "viewCount": 6
+  }
+]
+```
+
+*Item size needs to be 4*
+
+| variable     | value options       | note |
+|--------------|---------------------|------|
+| id           | Integer(`-1,-2,-3,-4,-5,-6,-7,-8`) | no need to change |
+| url     | URL | |
+| title  | String | |
+| favicon       | String(`ic_amazon.png,ic_kkday.webp, etc...`) | optional |
+| viewCount         | Integer(`20,18,16,14,12,10,8,6`) | no need to change |
+
+<br>
+#### `str_logo_man_notification `
+Sample Json:
+```javascript
+{
+  "serialNumber": 2,
+  "title": "test title 2",
+  "subtitle": "test subtitle 2",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Firefox_Logo%2C_2017.svg/512px-Firefox_Logo%2C_2017.svg.png"
+}
+```
+
+*Item size needs to be 4*
+
+| variable     | value options       | note |
+|--------------|---------------------|------|
+| serialNumber           | Integer | incremental serial number  |
+| title     | String | |
+| subtitle  | String | optional |
+| imageUrl       | URL | |
+
