@@ -322,7 +322,7 @@ Sample Json:
 ]
 ```
 
-*Item size needs to be 4*
+*Item size needs to be [0-8]*
 
 | variable     | value options       | note |
 |--------------|---------------------|------|
@@ -344,8 +344,6 @@ Sample Json:
   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Firefox_Logo%2C_2017.svg/512px-Firefox_Logo%2C_2017.svg.png"
 }
 ```
-
-*Item size needs to be 4*
 
 | variable     | value options       | note |
 |--------------|---------------------|------|
