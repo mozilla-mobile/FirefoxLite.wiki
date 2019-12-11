@@ -65,6 +65,7 @@ Sample Json:
 | type     |  Bookmarks: `0` <br> Downloads: `1` <br> History: `2` <br> Screenshots: `3` <br> Turbo Mode: `4` <br> Private Browsing: `5` <br> Night Mode: `6` <br> Block Image: `7` <br> Find In Page: `8` <br> Clear Cache: `9` <br> Perferences: `10` <br> Exit App: `11` |
 
 <br>
+
 #### `str_bottom_bar_items`, `str_menu_bottom_bar_items` and `str_private_bottom_bar_items`
 Sample Json:
 ```javascript
@@ -90,6 +91,7 @@ Notes:
 * `str_private_bottom_bar_items` has not supported `Tab Counter`, `Menu`, `New Tab`, `Capture` and `Bookmark`
 
 <br>
+
 #### `life_feed_providers`
 Sample Json:
 ```javascript
