@@ -119,6 +119,7 @@ Sample Json:
 | enable   | Boolean |
 
 <br>
+
 #### `str_e_commerce_shoppinglinks`
 Sample Json:
 ```javascript
@@ -146,6 +147,7 @@ Sample Json:
 | url      | URL |
 
 <br>
+
 #### `str_e_commerce_coupons`
 Sample Json:
 ```javascript
@@ -191,6 +193,7 @@ Sample Json:
 | active       | String |
 
 <br>
+
 #### `str_content_hub_items `, `str_content_hub_unread_enabled_items `
 Sample Json:
 ```javascript
@@ -209,6 +212,7 @@ Sample Json:
 | type     |  Travel: `1` <br> Shopping: `2` <br> News: `3` <br> Games: `4` 
 
 <br>
+
 #### `str_top_sites_fixed_items `
 Sample Json:
 ```javascript
@@ -256,6 +260,7 @@ Sample Json:
 
 
 <br>
+
 #### `str_top_sites_default_items `
 Sample Json:
 ```javascript
@@ -328,6 +333,7 @@ Sample Json:
 | viewCount         | Integer(`20,18,16,14,12,10,8,6`) | no need to change |
 
 <br>
+
 #### `str_logo_man_notification `
 Sample Json:
 ```javascript
