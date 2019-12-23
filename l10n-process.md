@@ -24,3 +24,6 @@ Once the strings are localized, we'll merge the result from Pontoon repo. _This 
 - get the latest build from [Pontoon repo](https://github.com/mozilla-l10n/zerda-android-l10n) `git fetch pontoon` & `git merge pontoon/master`. And then push to your own repo `git push yourRemoteNameForL10n master`
 - run [./tools/l10n/import-strings.sh](https://github.com/mozilla-tw/FirefoxLite/blob/master/tools/l10n/import-strings.sh)
 - Add new strings and commit the result
+
+### Customized strings
+If there's any string needed to be translated into other languages ahead of pontoon, we can land the string in strings_customized.xml [example](https://github.com/mozilla-tw/FirefoxLite/blob/master/app/src/main/res/values-th/strings_customized.xml) to hold the space before the translation is done. Since there could be duplicated in strings, it's required to run `./gradlew updateCustomizedStrings` before build to avoid duplicated strings.
