@@ -341,10 +341,10 @@ Sample Json:
   "messageId": "testMessageId",
   "title": "test title 2",
   "subtitle": "test subtitle 2",
-  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Firefox_Logo%2C_2017.svg/512px-Firefox_Logo%2C_2017.svg.png"
-},
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Firefox_Logo%2C_2017.svg/512px-Firefox_Logo%2C_2017.svg.png",
   "action": "rocket://content/travel",
   "type": "travel"
+}
 ```
 
 | variable     | value options       | note |
