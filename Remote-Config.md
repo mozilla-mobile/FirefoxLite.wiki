@@ -349,8 +349,10 @@ Sample Json:
 
 | variable     | value options       | note |
 |--------------|---------------------|------|
-| serialNumber           | Integer | incremental serial number  |
+| messageId | String | |
 | title     | String | |
 | subtitle  | String | optional |
-| imageUrl       | URL | |
+| imageUrl  | URL    | |
+| action    | String | An URL or a Deep Link |
+| type      | String | Telemetry usage |
 
