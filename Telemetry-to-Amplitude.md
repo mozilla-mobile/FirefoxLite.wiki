@@ -8,7 +8,7 @@
 
 ## Steps:
 - in project root
-- run below script to write the new mapping to the json file.
+- run below script to write the new mapping to the sql file.
 ```
 cp ./docs/view.sql [DATA-REPO-PATH]/templates/telemetry/rocket_android_events_v1/view.sql 
 cp ./docs/view.sql [DATA-REPO-PATH]/sql/telemetry/rocket_android_events_v1/view.sql 
