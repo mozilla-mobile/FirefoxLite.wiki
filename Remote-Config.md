@@ -27,7 +27,7 @@
 | str_bottom_bar_items              | [JSON](#str_bottom_bar_items-str_menu_bottom_bar_items-and-str_private_bottom_bar_items)       |
 | str_menu_bottom_bar_items         | [JSON](#str_bottom_bar_items-str_menu_bottom_bar_items-and-str_private_bottom_bar_items)       |
 | str_private_bottom_bar_items      | [JSON](#str_bottom_bar_items-str_menu_bottom_bar_items-and-str_private_bottom_bar_items)       |
-| str_content_hub_items      | [JSON](#str_content_hub_items--str_content_hub_unread_enabled_items-)       |
+| str_content_hub_items      | [JSON](#str_content_hub_items-)       |
 | bool_content_hub_item_text_enabled      | Boolean    |
 | str_top_sites_fixed_items      | [JSON](#str_top_sites_fixed_items-)       |
 | str_top_sites_default_items      | [JSON](#str_top_sites_default_items-)       |
