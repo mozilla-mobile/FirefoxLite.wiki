@@ -344,6 +344,7 @@ Sample Json:
   "type": "travel"
 }
 ```
+note: `imageUrl` should be a 120x120 image
 
 | variable     | value options       | note |
 |--------------|---------------------|------|
