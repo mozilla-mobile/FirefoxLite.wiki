@@ -344,14 +344,13 @@ Sample Json:
   "type": "travel"
 }
 ```
-note: `imageUrl` should be a 120x120 image
 
 | variable     | value options       | note |
 |--------------|---------------------|------|
 | messageId | String | |
 | title     | String | |
 | subtitle  | String | optional |
-| imageUrl  | URL    | |
+| imageUrl  | URL    | size: 120x120 |
 | action    | String | An URL or a Deep Link |
 | type      | String | Telemetry usage |
 
