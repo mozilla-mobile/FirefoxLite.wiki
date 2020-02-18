@@ -348,8 +348,8 @@ Sample Json:
 | variable     | value options       | note |
 |--------------|---------------------|------|
 | messageId | String | |
-| title     | String | |
-| subtitle  | String | optional |
+| title     | String | length maximum 24 Character |
+| subtitle  | String | optional ; length maximum 54 Character|
 | imageUrl  | URL    | size: 120x120 |
 | action    | String | An URL or a Deep Link |
 | type      | String | Telemetry usage |
