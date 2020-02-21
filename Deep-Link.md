@@ -11,3 +11,4 @@
 | Travel content home   | rocket://content/travel                                               |
 | Travel custom tab     | rocket://content/travel/item?url=$url&feed=$feed&source=$source       |
 | Reward list           | rocket://content/reward                                               |
+| Shopping search home  | rocket://content/shopping-search                                      |
