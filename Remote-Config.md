@@ -1,3 +1,8 @@
+# Purpose
+you will get insight on Firebase remote config to configure Firefox Lite features. Before starting, please check [FxLite Firebase Remote Config Strategy ](https://docs.google.com/document/d/1UbfacsBo7UjQwvxc99bYybLa1peJqSPYICz2qvCIHSU/edit#heading=h.950yml9va0l0) to have knowledge on how to request, modify and verify remote config. And if you need more deep dive step-by-step configuration , please refer [Firefox Lite - Remote Config Deep-Dive Usage](https://docs.google.com/spreadsheets/d/1AJZaeNDln6TJWjoilB3oz9AYpVkCTCkH4tXoo9oJMz8/edit?ts=5bea38ae#gid=1047128443).
+
+ 
+
 # Parameters
 
 | Key                               | Value Type |
