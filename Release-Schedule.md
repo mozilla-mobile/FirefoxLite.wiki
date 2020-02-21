@@ -14,6 +14,10 @@
 | -------------  | ------------- | ------------- | ------------- | 
 | Feb-10 | Feb-20  | [Sprint#3-3](https://github.com/mozilla-tw/FirefoxLite/milestone/60) | AB test in place ; Server Notification ; Content engagement related ; Important bugs | 
 
+## Sprint 4-1
+| Begin | RC  | Sprint backlog | Sprint Goals |
+| -------------  | ------------- | ------------- | ------------- | 
+| Feb-24 | Mar-6  | [Sprint#4-3](https://github.com/mozilla-tw/FirefoxLite/milestone/61) |   | 
 
 * Note: L10n due is one calendar day before RC
 * date/time is by UTC+8 EOD
