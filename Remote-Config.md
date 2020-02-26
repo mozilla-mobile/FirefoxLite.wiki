@@ -355,7 +355,7 @@ Sample Json:
 | messageId | String | |
 | title     | String | length maximum 24 Character |
 | subtitle  | String | optional ; length maximum 54 Character|
-| imageUrl  | URL    | nullable, size: 120x120 |
+| imageUrl  | URL    | optional ; size: 120x120 |
 | action    | String | An URL or a Deep Link |
 | type      | String | Telemetry usage |
 
