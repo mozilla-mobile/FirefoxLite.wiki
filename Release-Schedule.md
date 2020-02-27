@@ -17,7 +17,7 @@
 ## Sprint 4-1
 | Begin | RC  | Sprint backlog | Sprint Goals |
 | -------------  | ------------- | ------------- | ------------- | 
-| Feb-24 | Mar-6  | [Sprint#4-1](https://github.com/mozilla-tw/FirefoxLite/milestone/61) | Firebase Communication Tool optimization ; Build FxLite Notification System 1.0 ; Fix important bugs  | 
+| Feb-24 | Mar-6  | [Sprint#4-1](https://github.com/mozilla-tw/FirefoxLite/milestone/61) | Firebase Communication Tool optimization ; Build FxLite Notification System 1.0 ; Spike for Smart Shopping Search ; Fix important bugs  | 
 
 * Note: L10n due is one calendar day before RC
 * date/time is by UTC+8 EOD
