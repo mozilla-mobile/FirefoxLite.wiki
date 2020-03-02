@@ -373,7 +373,7 @@ Sample Json:
 
 | variable           | value options | note     |
 |--------------------|---------------|----------|
-| message            | String        |          |
+| message            | String        | length maximum 100 Character         |
 | push_deep_link     | String        | optional |
 | push_open_url      | String        | optional |
 | push_command       | String        | optional |
