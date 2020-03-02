@@ -17,6 +17,7 @@ You will get insight on Firebase remote config to configure Firefox Lite feature
 | vpn_recommender_url               | URL        |
 | vpn_recommender_package           | String     |
 | first_launch_timer_minutes        | Long       |
+| first_launch_notification         | [JSON](#first_launch_notification)       |
 | enable_life_feed                  | Boolean    |
 | life_feed_providers               | [JSON](#life_feed_providers)       |
 | str_e_commerce_shoppinglinks      | [JSON](#str_e_commerce_shoppinglinks)       |
@@ -358,4 +359,22 @@ Sample Json:
 | imageUrl  | URL    | optional ; size: 120x120 |
 | action    | String | An URL or a Deep Link |
 | type      | String | Telemetry usage |
+
+<br>
+
+#### `first_launch_notification `
+Sample Json:
+```javascript
+{
+  "message": "I'm Message",
+  "push_deep_link": "rocket://content/reward"
+}
+```
+
+| variable           | value options | note     |
+|--------------------|---------------|----------|
+| message            | String        |          |
+| push_deep_link     | String        | optional |
+| push_open_url      | String        | optional |
+| push_command       | String        | optional |
 
