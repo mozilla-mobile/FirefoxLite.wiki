@@ -17,7 +17,7 @@ You will get insight on Firebase remote config to configure Firefox Lite feature
 | vpn_recommender_url               | URL        |
 | vpn_recommender_package           | String     |
 | first_launch_timer_minutes        | Long       |
-| first_launch_notification         | [JSON](#first_launch_notification)       |
+| first_launch_notification         | [JSON](#first_launch_notification-)       |
 | enable_life_feed                  | Boolean    |
 | life_feed_providers               | [JSON](#life_feed_providers)       |
 | str_e_commerce_shoppinglinks      | [JSON](#str_e_commerce_shoppinglinks)       |
