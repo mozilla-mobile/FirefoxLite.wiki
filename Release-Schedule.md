@@ -23,7 +23,9 @@
 ## Sprint 4-2
 | Begin | RC  | Sprint backlog | Sprint Goals |
 | -------------  | ------------- | ------------- | ------------- | 
-| Mar-9 | Mar-20  | [Sprint#4-2](https://github.com/mozilla-tw/FirefoxLite/milestone/62) |   | 
+| Mar-9 | Mar-20  | [Sprint#4-2](https://github.com/mozilla-tw/FirefoxLite/milestone/62) | New switch UI in Smart Shopping Search; 
+Integrate Smart Shopping Search with normal search; 
+Fix important bugs  | 
 * Note: L10n due is one calendar day before RC
 * date/time is by UTC+8 EOD
 
