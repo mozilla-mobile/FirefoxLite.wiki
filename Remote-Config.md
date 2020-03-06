@@ -366,7 +366,7 @@ Sample Json:
 Sample Json:
 ```javascript
 {
-  "message_id": "ID0001",
+  "messageId": "ID0001",
   "title": "I'm title",
   "message": "I'm Message",
   "push_deep_link": "rocket://content/reward"
