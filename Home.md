@@ -23,6 +23,14 @@ Each Github issue has at least 2 labels :
   * _**V-MSRP**_
   * _**V-BACKEND**_
 
+# Additional Labels for Feature Grooming
+| Labels | When to add  | Who to tag | Criteria of un-tagging | Who to untag|
+| -------------  | ------------- | ------------- | ------------- | ------------- | 
+| need metrics | 1. Tag on tickets moving to "design phase"  2.Check regularly for the "design phase" tickets during feature grooming meeting. | PM | BI inputs; DEV confirms (with comments) | BI|
+| need bi audit | 1. While removing ticket's 'need metrics' label, tag it if it would require audit. 2. Final overview of the sprint backlog at the end of sprint planning. | BI | BI confirms | BI|
+| need ux/vd | 1. Tag on tickets moving to "design phase" 2 Check regularly for the "design phase" tickets during feature grooming meeting. | PM | UX inputs (with comments or spec attached) | UX|
+| need design audit | 1. While removing ticket's 'need UX/VD' label, tag it if it would require audit. 2. Final overview of the sprint backlog at the end of sprint planning.| UX | UX/VD confirms | UX |
+
 # Planning and Development
 Each Github issue can be categorized into the following two types
 ###  1. New Feature
