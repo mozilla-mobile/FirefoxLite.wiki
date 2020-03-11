@@ -26,11 +26,11 @@ Each Github issue has at least 2 labels :
 # Additional Labels for Feature Grooming
 | Labels | When to add  | Who to tag | Criteria of un-tagging | Who to untag|
 | -------------  | ------------- | ------------- | ------------- | ------------- | 
-| need metrics | 1. Tag on tickets moving to "design phase"  2.Check regularly for the "design phase" tickets during feature grooming meeting. | PM | BI inputs; DEV confirms (with comments) | BI|
-| need bi audit | 1. While removing ticket's 'need metrics' label, tag it if it would require audit. 2. Final overview of the sprint backlog at the end of sprint planning. | BI | BI confirms | BI|
-| need ux/vd | 1. Tag on tickets moving to "design phase" 2 Check regularly for the "design phase" tickets during feature grooming meeting. | PM | UX inputs (with comments or spec attached) | UX|
-| need design audit | 1. While removing ticket's 'need UX/VD' label, tag it if it would require audit. 2. Final overview of the sprint backlog at the end of sprint planning.| UX | UX/VD confirms | UX |
-| need size | Precondition: Clearing "need ux/vd", "need _metrics" 1.Tag on tickets moving to "design phase" 2. Check regularly for the "design phase" tickets during feature grooming meeting. | PM | DEV inputs | DEV |
+| need metrics | 1. Tag on tickets moving to "design phase";  2.Check regularly for the "design phase" tickets during feature grooming meeting. | PM | BI inputs; DEV confirms (with comments) | BI|
+| need bi audit | 1. While removing ticket's 'need metrics' label, tag it if it would require audit; 2. Final overview of the sprint backlog at the end of sprint planning. | BI | BI confirms | BI|
+| need ux/vd | 1. Tag on tickets moving to "design phase"; 2. Check regularly for the "design phase" tickets during feature grooming meeting. | PM | UX inputs (with comments or spec attached) | UX|
+| need design audit | 1. While removing ticket's 'need UX/VD' label, tag it if it would require audit; 2. Final overview of the sprint backlog at the end of sprint planning.| UX | UX/VD confirms | UX |
+| need size | Precondition: Clearing "need ux/vd", "need _metrics"; 1.Tag on tickets moving to "design phase";  2. Check regularly for the "design phase" tickets during feature grooming meeting. | PM | DEV inputs | DEV |
 | size = (S, M, L, XL) | While removing ticket's 'need size' label, tag S, M, L, XL accordingly| DEV | NA | NA|
 
 # Planning and Development
