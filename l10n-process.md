@@ -27,3 +27,5 @@ Once the strings are localized, we'll merge the result from Pontoon repo. _This 
 
 ### Customized strings
 If there's any string needed to be translated into other languages ahead of pontoon, we can land the string in strings_customized.xml [example](https://github.com/mozilla-tw/FirefoxLite/blob/master/app/src/main/res/values-th/strings_customized.xml) to hold the space before the translation is done. Since there could be duplicated in strings, it's required to run `./gradlew updateCustomizedStrings` before build to avoid duplicated strings.
+
+with [#4737](https://github.com/mozilla-tw/FirefoxLite/pull/4737) landed, we move customized resources to an independent module. For all the customized strings, simply add the strings to corresponded locale folders. tools/l10n/update_customized_resources.py will remove the redundant strings at build time.
