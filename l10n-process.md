@@ -1,3 +1,6 @@
+## Trigger from Bitrise CI
+[Document for triggering from Bitrise CI (Restricted within mozilla corp)](https://docs.google.com/document/d/1hJ7dpfOXqq5aExjBy5YjChhzYx_S3a31-KlO6X3iZ_c/edit)
+
 ## prepare environment:
 - If it's your first time do so, install python packages by `pip install -r tools/l10n/android2po/requirements.txt`
 - Fork [zerda-android-l10n](https://github.com/mozilla-l10n/zerda-android-l10n/) to your Github account(e.g. `https://github.com/your_account/zerda-android-l10n/ `
