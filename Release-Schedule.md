@@ -28,7 +28,7 @@
 ## Sprint 4-3
 | Begin | RC  | Sprint backlog | Sprint Goals |
 | -------------  | ------------- | ------------- | ------------- | 
-| Mar-9 | Apr-10  | [Sprint#4-3](https://github.com/mozilla-tw/FirefoxLite/milestone/63) |...  | 
+| Mar-9 | Apr-10  | [Sprint#4-3](https://github.com/mozilla-tw/FirefoxLite/milestone/63) | Shopping search enhancements  | 
 
 * Note: L10n due is one calendar day before RC
 * date/time is by UTC+8 EOD
