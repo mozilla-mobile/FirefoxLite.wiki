@@ -39,6 +39,7 @@
 | Begin | RC  | Sprint backlog | Sprint Goals |
 | -------------  | ------------- | ------------- | ------------- | 
 | Apr-27 | May-8  | [Sprint#4-5]() |   | 
+
 *5/1 is public holiday in Taiwan
 
 ## Sprint 4-6
@@ -61,6 +62,7 @@
 | Begin | RC  | Sprint backlog | Sprint Goals |
 | -------------  | ------------- | ------------- | ------------- | 
 | June-22 | July-3  | [Sprint#4-9]() |   | 
+
 *Overlaps dragon boat festival holidays in Taiwan
 
 * Note: L10n due is one calendar day before RC
