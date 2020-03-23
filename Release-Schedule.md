@@ -28,7 +28,7 @@
 ## Sprint 4-3
 | Begin | RC  | Sprint backlog | Sprint Goals |
 | -------------  | ------------- | ------------- | ------------- | 
-| Mar-9 | Apr-10  | [Sprint#4-3](https://github.com/mozilla-tw/FirefoxLite/milestone/63) | Shopping search enhancements  | 
+| Mar-23 | Apr-10  | [Sprint#4-3](https://github.com/mozilla-tw/FirefoxLite/milestone/63) | Shopping search enhancements  | 
 
 ## Sprint 4-4
 | Begin | RC  | Sprint backlog | Sprint Goals |
