@@ -30,6 +30,39 @@
 | -------------  | ------------- | ------------- | ------------- | 
 | Mar-9 | Apr-10  | [Sprint#4-3](https://github.com/mozilla-tw/FirefoxLite/milestone/63) | Shopping search enhancements  | 
 
+## Sprint 4-4
+| Begin | RC  | Sprint backlog | Sprint Goals |
+| -------------  | ------------- | ------------- | ------------- | 
+| Apr-13 | Apr-24  | [Sprint#4-4]() |   | 
+
+## Sprint 4-5
+| Begin | RC  | Sprint backlog | Sprint Goals |
+| -------------  | ------------- | ------------- | ------------- | 
+| Apr-27 | May-8  | [Sprint#4-5]() |   | 
+*5/1 is public holiday in Taiwan
+
+## Sprint 4-6
+| Begin | RC  | Sprint backlog | Sprint Goals |
+| -------------  | ------------- | ------------- | ------------- | 
+| May-11 | May-22  | [Sprint#4-6]() |   | 
+
+## Sprint 4-7
+| Begin | RC  | Sprint backlog | Sprint Goals |
+| -------------  | ------------- | ------------- | ------------- | 
+| May-25 | June-5  | [Sprint#4-7]() |   | 
+
+## Sprint 4-8
+| Begin | RC  | Sprint backlog | Sprint Goals |
+| -------------  | ------------- | ------------- | ------------- | 
+| June-8 | June-19  | [Sprint#4-8]() |   | 
+
+
+## Sprint 4-9
+| Begin | RC  | Sprint backlog | Sprint Goals |
+| -------------  | ------------- | ------------- | ------------- | 
+| June-22 | July-3  | [Sprint#4-9]() |   | 
+*Overlaps dragon boat festival holidays in Taiwan
+
 * Note: L10n due is one calendar day before RC
 * date/time is by UTC+8 EOD
 
