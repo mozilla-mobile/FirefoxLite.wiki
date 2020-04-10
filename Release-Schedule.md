@@ -33,7 +33,7 @@
 ## Sprint 4-4
 | Begin | RC  | Sprint backlog | Sprint Goals |
 | -------------  | ------------- | ------------- | ------------- | 
-| Apr-13 | Apr-24  | [Sprint#4-4]() |   | 
+| Apr-13 | Apr-24  | [Sprint#4-4](https://github.com/mozilla-tw/FirefoxLite/milestone/64) |   | 
 
 ## Sprint 4-5
 | Begin | RC  | Sprint backlog | Sprint Goals |
