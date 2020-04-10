@@ -33,7 +33,7 @@
 ## Sprint 4-4
 | Begin | Beta  | Sprint backlog | Sprint Goals |
 | -------------  | ------------- | ------------- | ------------- | 
-| Apr-13 | Apr-24  | [Sprint#4-4](https://github.com/mozilla-tw/FirefoxLite/milestone/64) |   | 
+| Apr-13 | Apr-24  | [Sprint#4-4](https://github.com/mozilla-tw/FirefoxLite/milestone/64) | Top Site AB testing; Fix important bugs (Youtube, Shopping Search); Dailyhunt API fixes; | 
 
 ## Sprint 4-5
 | Begin | Beta  | Sprint backlog | Sprint Goals |
