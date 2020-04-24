@@ -38,7 +38,7 @@
 ## Sprint 4-5
 | Begin | Beta  | Sprint backlog | Sprint Goals |
 | -------------  | ------------- | ------------- | ------------- | 
-| Apr-27 | May-8  | [Sprint#4-5]() | Top Site AB testing; Landscape features; Upload Amazon Icon; Fix important bugs (Shopping Search) | 
+| Apr-27 | May-8  | [Sprint#4-5](https://github.com/mozilla-tw/FirefoxLite/milestone/65) | Top Site AB testing; Landscape features; Upload Amazon Icon; Fix important bugs (Shopping Search) | 
 
 *5/1 is public holiday in Taiwan
 
