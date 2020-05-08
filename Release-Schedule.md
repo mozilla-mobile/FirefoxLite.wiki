@@ -45,7 +45,7 @@
 ## Sprint 4-6
 | Begin | Beta  | Sprint backlog | Sprint Goals |
 | -------------  | ------------- | ------------- | ------------- | 
-| May-11 | May-22  | [Sprint#4-6](https://github.com/mozilla-tw/FirefoxLite/milestone/66) |   | 
+| May-11 | May-22  | [Sprint#4-6](https://github.com/mozilla-tw/FirefoxLite/milestone/66) | Landscape features; Important Bugs(Shopping Search); Default browser Flow | 
 
 ## Sprint 4-7
 | Begin | Beta  | Sprint backlog | Sprint Goals |
