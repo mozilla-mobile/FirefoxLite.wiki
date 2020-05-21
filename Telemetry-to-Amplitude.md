@@ -19,4 +19,4 @@ cp ./docs/view.sql ../bigquery-etl/sql/telemetry/rocket_android_events_v1/view.s
 
 - Create a new PR to the data team's repo [Sample PR](https://github.com/mozilla/bigquery-etl/pull/685)
 - Ask the BI team to verify the script again.
-- Ask Frank from the data team to review and merge.
+- Ask Frank from the data team to review and merge or slack tpe-metrics to ask questions.
