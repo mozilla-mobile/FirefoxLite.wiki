@@ -50,7 +50,7 @@
 ## Sprint 4-7
 | Begin | Beta  | Sprint backlog | Sprint Goals |
 | -------------  | ------------- | ------------- | ------------- | 
-| May-25 | June-5  | [Sprint#4-7](https://github.com/mozilla-tw/FirefoxLite/milestone/67) |   | 
+| May-25 | June-5  | [Sprint#4-7](https://github.com/mozilla-tw/FirefoxLite/milestone/67) | Set Default Browser; Swipe tab to refresh; Dailyhunt issues; Menu redesign part 1/2 | 
 
 ## Sprint 4-8
 | Begin | Beta  | Sprint backlog | Sprint Goals |
