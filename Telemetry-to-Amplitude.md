@@ -4,7 +4,7 @@
 
 ## Trigger from Bitrise CI
 
-Document for [triggering event ping PR from Bitrise CI (Restricted within mozilla corp)](https://docs.google.com/document/d/11HsPLE5UuB2ypAVxQhvYfmX2l6XFGmvVYevne6ResOA/edit?usp=sharing)
+Document for [triggering event ping PR from Bitrise CI](https://docs.google.com/document/d/11HsPLE5UuB2ypAVxQhvYfmX2l6XFGmvVYevne6ResOA/edit?usp=sharing) (Restricted within mozilla corp)
 
 ## Setup
 - fork https://github.com/mozilla/bigquery-etl. Assume its location is [DATA-REPO-PATH]
