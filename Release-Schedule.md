@@ -65,6 +65,12 @@
 
 *Overlaps dragon boat festival holidays in Taiwan
 
+
+## Sprint 4-10
+| Begin | Beta  | Sprint backlog | Sprint Goals |
+| -------------  | ------------- | ------------- | ------------- | 
+| July-6 | July-17  | [Sprint#4-10]() |   | 
+
 * Note: L10n due is one calendar day before RC
 * date/time is by UTC+8 EOD
 
