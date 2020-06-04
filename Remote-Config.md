@@ -31,7 +31,7 @@ You will get insight on Firebase remote config to configure Firefox Lite feature
 | str_share_app_dialog_msg          | String     |
 | str_menu_items                    | [JSON](#str_menu_items)       |
 | str_bottom_bar_items_v2              | [JSON](#str_bottom_bar_items_v2-str_menu_bottom_bar_items_v2_5-and-str_private_bottom_bar_items)       |
-| str_menu_bottom_bar_items         | [JSON](#str_bottom_bar_items_v2-str_menu_bottom_bar_items_v2_5-and-str_private_bottom_bar_items)       |
+| str_menu_bottom_bar_items_v2_5         | [JSON](#str_bottom_bar_items_v2-str_menu_bottom_bar_items_v2_5-and-str_private_bottom_bar_items)       |
 | str_private_bottom_bar_items      | [JSON](#str_bottom_bar_items_v2-str_menu_bottom_bar_items_v2_5-and-str_private_bottom_bar_items)       |
 | str_content_hub_items      | [JSON](#str_content_hub_items-)       |
 | bool_content_hub_item_text_enabled      | Boolean    |
