@@ -86,7 +86,7 @@ Sample Json:
 
 | variable | value options           |
 |----------|-------------------------|
-| type     |  Tab Counter: `0` <br> Menu: `1` <br> New Tab: `2` <br> Search: `3` <br> Capture: `4` <br> Pin Shortcut: `5` <br> Bookmark: `6` <br> Refresh: `7` <br> Share: `8` <br> Forward: `9` <br> Private Home: `10` <br> Delete Tab: `11` <br> Tracker: `12` <br> Back: `13` |
+| type     |  Tab Counter: `0` <br> Menu: `1` <br> New Tab: `2` <br> Search: `3` <br> Capture: `4` <br> Pin Shortcut: `5` <br> Bookmark: `6` <br> Refresh: `7` <br> Share: `8` <br> Forward: `9` <br> Private Home: `10` <br> Delete Tab: `11` <br> Tracker: `12` |
 
 Notes:
 * Can not contain duplicate items
