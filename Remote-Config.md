@@ -30,9 +30,9 @@ You will get insight on Firebase remote config to configure Firefox Lite feature
 | str_share_app_dialog_content      | String     |
 | str_share_app_dialog_msg          | String     |
 | str_menu_items                    | [JSON](#str_menu_items)       |
-| str_bottom_bar_items_v2              | [JSON](#str_bottom_bar_items_v2-str_menu_bottom_bar_items-and-str_private_bottom_bar_items)       |
-| str_menu_bottom_bar_items         | [JSON](#str_bottom_bar_items_v2-str_menu_bottom_bar_items-and-str_private_bottom_bar_items)       |
-| str_private_bottom_bar_items      | [JSON](#str_bottom_bar_items_v2-str_menu_bottom_bar_items-and-str_private_bottom_bar_items)       |
+| str_bottom_bar_items_v2              | [JSON](#str_bottom_bar_items_v2-str_menu_bottom_bar_items_v2_5-and-str_private_bottom_bar_items)       |
+| str_menu_bottom_bar_items         | [JSON](#str_bottom_bar_items_v2-str_menu_bottom_bar_items_v2_5-and-str_private_bottom_bar_items)       |
+| str_private_bottom_bar_items      | [JSON](#str_bottom_bar_items_v2-str_menu_bottom_bar_items_v2_5-and-str_private_bottom_bar_items)       |
 | str_content_hub_items      | [JSON](#str_content_hub_items-)       |
 | bool_content_hub_item_text_enabled      | Boolean    |
 | str_top_sites_fixed_items      | [JSON](#str_top_sites_fixed_items-)       |
@@ -70,7 +70,7 @@ Sample Json:
 
 <br>
 
-#### `str_bottom_bar_items_v2`, `str_menu_bottom_bar_items` and `str_private_bottom_bar_items`
+#### `str_bottom_bar_items_v2`, `str_menu_bottom_bar_items_v2_5` and `str_private_bottom_bar_items`
 Sample Json:
 ```javascript
 [
@@ -86,7 +86,7 @@ Sample Json:
 
 | variable | value options           |
 |----------|-------------------------|
-| type     |  Tab Counter: `0` <br> Menu: `1` <br> New Tab: `2` <br> Search: `3` <br> Capture: `4` <br> Pin Shortcut: `5` <br> Bookmark: `6` <br> Refresh: `7` <br> Share: `8` <br> Forward: `9` <br> Private Home: `10` <br> Delete Tab: `11` <br> Tracker: `12` |
+| type     |  Tab Counter: `0` <br> Menu: `1` <br> New Tab: `2` <br> Search: `3` <br> Capture: `4` <br> Pin Shortcut: `5` <br> Bookmark: `6` <br> Refresh: `7` <br> Share: `8` <br> Forward: `9` <br> Private Home: `10` <br> Delete Tab: `11` <br> Tracker: `12` <br> Back: `13` (str_menu_bottom_bar_items_v2_5 only) |
 
 Notes:
 * Can not contain duplicate items
