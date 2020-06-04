@@ -90,7 +90,6 @@ Sample Json:
 
 Notes:
 * Can not contain duplicate items
-* `str_bottom_bar_items` only support `Tab Counter` and `Menu` for the item positions `0` and `4`
 * `str_bottom_bar_items` and `str_menu_bottom_bar_items` has not supported `Private Home`, `Delete Tab` and `Tracker`
 * `str_private_bottom_bar_items` has not supported `Tab Counter`, `Menu`, `New Tab`, `Capture` and `Bookmark`
 
