@@ -70,7 +70,7 @@ Sample Json:
 
 <br>
 
-#### `str_bottom_bar_items`, `str_menu_bottom_bar_items` and `str_private_bottom_bar_items`
+#### `str_bottom_bar_items_v2`, `str_menu_bottom_bar_items` and `str_private_bottom_bar_items`
 Sample Json:
 ```javascript
 [
