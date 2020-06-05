@@ -55,7 +55,7 @@
 ## Sprint 4-8
 | Begin | Beta  | Sprint backlog | Sprint Goals |
 | -------------  | ------------- | ------------- | ------------- | 
-| June-8 | June-19  | [Sprint#4-8](https://github.com/mozilla-tw/FirefoxLite/milestone/68) |   | 
+| June-8 | June-19  | [Sprint#4-8](https://github.com/mozilla-tw/FirefoxLite/milestone/68) | Menu Redesign, Home customization, Awesome Bar | 
 
 
 ## Sprint 4-9
