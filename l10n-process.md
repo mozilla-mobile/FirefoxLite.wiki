@@ -1,3 +1,5 @@
+## l10n Best Practice
+[Document for l10n Best Practice](https://docs.google.com/document/d/1jFI6VP7oRopB9OyZKUAGgeMEdnAqiWovYuttICRO0Oc/edit?usp=sharing)
 ## Trigger from Bitrise CI
 [Document for triggering from Bitrise CI (Restricted within mozilla corp)](https://docs.google.com/document/d/1hJ7dpfOXqq5aExjBy5YjChhzYx_S3a31-KlO6X3iZ_c/edit)
 
