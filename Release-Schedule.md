@@ -63,8 +63,8 @@
 | -------------  | ------------- | ------------- | ------------- | 
 | June-22 | July-3  | [Sprint#4-9]() | Home customization, Awesome Bar, important bug fixes  | 
 
-*Overlaps dragon boat festival holidays in Taiwan
-* Sprint 4-8 is internal release
+* Overlaps dragon boat festival holidays in Taiwan
+* Sprint 4-9 is internal release
 
 
 
