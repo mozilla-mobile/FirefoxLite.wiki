@@ -42,6 +42,7 @@ You will get insight on Firebase remote config to configure Firefox Lite feature
 | bool_msrp_enabled      | Boolean    |
 | str_apk_download_link      | URL        |
 | str_set_default_browser_tutorial_images      | [JSON](#str_set_default_browser_tutorial_images-)       |
+| str_recommended_sites      | [JSON](#str_recommended_sites-)       |
 
 # JSON Format
 
@@ -399,3 +400,71 @@ Sample Json:
 | flow_1_step_1_image_url     | URL | |
 | flow_1_step_2_image_url     | URL | |
 | flow_2_step_2_image_url     | URL | |
+
+<br>
+
+#### `str_recommended_sites `
+Sample Json:
+```javascript
+[
+  {
+    "categoryId": "1",
+    "categoryName": "Popular Websites",
+    "sites": [
+      {
+        "id": -1001,
+        "url": "https://m.youtube.com",
+        "title": "YouTube",
+        "favicon": "ic_youtube.png",
+        "viewCount": 0
+      },
+      {
+        "id": -1002,
+        "url": "https://m.facebook.com",
+        "title": "Facebook",
+        "favicon": "ic_facebook.png",
+        "viewCount": 0
+      },
+      {
+        "id": -1003,
+        "url": "https://mobile.twitter.com",
+        "title": "Twitter",
+        "favicon": "ic_twitter.png",
+        "viewCount": 0
+      }
+    ]
+  },
+  {
+    "categoryId": "2",
+    "categoryName": "News",
+    "sites": [
+      {
+        "id": -2001,
+        "url": "https://www.nytimes.com/section/world",
+        "title": "NYTimes",
+        "favicon": "ic_nytimes.webp",
+        "viewCount": 0
+      },
+      {
+        "id": -2002,
+        "url": "https://www.yahoo.com/news/world/",
+        "title": "Yahoo News",
+        "favicon": "ic_yahoo.webp",
+        "viewCount": 0
+      }
+    ]
+  }
+]
+```
+
+| variable     | value options       | note |
+|--------------|---------------------|------|
+| categoryId           | Integer(`1,2,3,4,5`) | no need to change |
+| categoryName  | String | |
+| sites  | JsonArray | |
+| id           | Integer(`-1001,-1002,-1003`) | no need to change |
+| url     | URL | |
+| title  | String | |
+| favicon       | String(`ic_amazon.png,ic_kkday.webp, etc...`) | optional |
+| viewCount         | Integer(`0`) | no need to change |
+
