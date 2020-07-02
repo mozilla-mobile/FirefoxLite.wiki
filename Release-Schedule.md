@@ -61,7 +61,7 @@
 ## Sprint 4-9
 | Begin | Beta  | Sprint backlog | Sprint Goals |
 | -------------  | ------------- | ------------- | ------------- | 
-| June-22 | July-3  | [Sprint#4-9]() | Home customization, Awesome Bar, important bug fixes (Menu) | 
+| June-22 | July-3  | [Sprint#4-9](https://github.com/mozilla-tw/FirefoxLite/milestone/69) | Home customization, Awesome Bar, important bug fixes (Menu) | 
 
 * Overlaps dragon boat festival holidays in Taiwan
 * Sprint 4-9 is internal release
