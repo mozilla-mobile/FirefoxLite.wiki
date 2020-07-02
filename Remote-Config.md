@@ -41,6 +41,7 @@ You will get insight on Firebase remote config to configure Firefox Lite feature
 | str_logo_man_notification      | [JSON](#str_logo_man_notification-)       |
 | bool_msrp_enabled      | Boolean    |
 | str_apk_download_link      | URL        |
+| str_set_default_browser_tutorial_images      | [JSON](#str_set_default_browser_tutorial_images-)       |
 
 # JSON Format
 
@@ -382,3 +383,19 @@ Sample Json:
 | push_open_url      | String        | optional |
 | push_command       | String        | optional |
 
+<br>
+
+#### `str_set_default_browser_tutorial_images `
+Sample Json:
+```javascript
+{
+  "flow_1_step_1_image_url": "https://rocketnightly.firebaseapp.com/SD_goto_system_step1_ID.png",
+  "flow_1_step_2_image_url": "https://rocketnightly.firebaseapp.com/SD_goto_system_step2_ID.png",
+  "flow_2_step_2_image_url": "https://rocketnightly.firebaseapp.com/SD_open_external_ID.png"
+}
+```
+| variable     | value options       | note |
+|--------------|---------------------|------|
+| flow_1_step_1_image_url     | URL | |
+| flow_1_step_2_image_url     | URL | |
+| flow_2_step_2_image_url     | URL | |
