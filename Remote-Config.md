@@ -277,12 +277,14 @@ Sample Json:
     "id": -1,
     "url": "https://m.youtube.com/",
     "title": "RemoteDefault",
+    "favicon": "",
     "viewCount": 1000
   },
   {
     "id": -2,
     "url": "https://m.facebook.com/",
     "title": "RemoteDefault",
+    "favicon": "",
     "viewCount": 995
   },
   {
