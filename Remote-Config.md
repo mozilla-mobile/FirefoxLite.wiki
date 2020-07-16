@@ -276,55 +276,54 @@ Sample Json:
     "id": -1,
     "url": "https://m.youtube.com/",
     "title": "RemoteDefault",
-    "viewCount": 20
+    "viewCount": 1000
   },
   {
     "id": -2,
     "url": "https://m.facebook.com/",
     "title": "RemoteDefault",
-    "viewCount": 18
+    "viewCount": 995
   },
   {
     "id": -3,
     "url": "https://www.wikipedia.org/",
     "title": "RemoteDefault",
     "favicon": "ic_wikipedia.png",
-    "viewCount": 16
+    "viewCount": 990
   },
   {
     "id": -4,
     "url": "https://mobile.twitter.com",
     "title": "RemoteDefault",
     "favicon": "ic_twitter.png",
-    "viewCount": 14
+    "viewCount": 985
   },
   {
     "id": -5,
     "url": "https://www.instagram.com/",
     "title": "RemoteDefault",
     "favicon": "ic_instagram.png",
-    "viewCount": 12
+    "viewCount": 28
   },
   {
     "id": -6,
     "url": "https://www.reddit.com/",
     "title": "RemoteDefault",
     "favicon": "ic_reddit.png",
-    "viewCount": 10
+    "viewCount": 26
   },
   {
     "id": -7,
     "url": "https://www.linkedin.com/",
     "title": "RemoteDefault",
     "favicon": "ic_linkedin.png",
-    "viewCount": 8
-  },
+    "viewCount": 24  },
   {
     "id": -8,
     "url": "https://www.ebay.com",
     "title": "RemoteDefault",
     "favicon": "ic_ebay.png",
-    "viewCount": 6
+    "viewCount": 22
   }
 ]
 ```
@@ -337,7 +336,7 @@ Sample Json:
 | url     | URL | |
 | title  | String | |
 | favicon       | String(`ic_amazon.png,ic_kkday.webp, etc...`) | optional |
-| viewCount         | Integer(`20,18,16,14,12,10,8,6`) | no need to change |
+| viewCount         | Integer(`1000,995,990,985,28,26,24,22...`) | no need to change |
 
 <br>
 
