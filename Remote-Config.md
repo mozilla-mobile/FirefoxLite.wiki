@@ -262,7 +262,7 @@ Sample Json:
 | id           | Integer(`-100,-101,-102,-103`) | no need to change |
 | url     | URL | |
 | title  | String | |
-| favicon       | String(`ic_amazon.png,ic_kkday.webp, etc...`) | (can be empty string: ``) |
+| favicon       | String(`ic_amazon.png,ic_kkday.webp, etc..., or empty string`) |  |
 | viewCount         | Integer(`0`) | no need to change |
 
 
