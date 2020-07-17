@@ -331,8 +331,6 @@ Sample Json:
 ]
 ```
 
-*Item size needs to be [0-8]*
-
 | variable     | value options       | note |
 |--------------|---------------------|------|
 | id           | Integer(`-1,-2,-3,-4,-5,-6,-7,-8`) | no need to change |
@@ -470,8 +468,6 @@ Sample Json:
   }
 ]
 ```
-
-*Item size needs to be [0-8]*
 
 | variable     | value options       | note |
 |--------------|---------------------|------|
