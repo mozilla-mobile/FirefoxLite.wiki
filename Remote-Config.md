@@ -38,8 +38,7 @@ You will get insight on Firebase remote config to configure Firefox Lite feature
 | bool_content_hub_item_text_enabled      | Boolean    |
 | str_top_sites_fixed_items      | [JSON](#str_top_sites_fixed_items-str_top_sites_fixed_items_v2_5)       |
 | str_top_sites_fixed_items_v2_5      | [JSON](#str_top_sites_fixed_items-str_top_sites_fixed_items_v2_5)       |
-| str_top_sites_default_items      | [JSON](#str_top_sites_default_items-str_top_sites_default_items_v2_5)       |
-| str_top_sites_default_items_v2_5      | [JSON](#str_top_sites_default_items-)       |
+| str_top_sites_default_items      | [JSON](#str_top_sites_default_items-)       |
 | str_top_sites_default_items_v2_5      | [JSON](#str_top_sites_default_items_v2_5-)       |
 | str_logo_man_notification      | [JSON](#str_logo_man_notification-)       |
 | bool_msrp_enabled      | Boolean    |
