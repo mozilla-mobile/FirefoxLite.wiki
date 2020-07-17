@@ -269,8 +269,6 @@ Sample Json:
 ]
 ```
 
-*Item size can be [0-4]*
-
 | variable | value options           |
 |----------|-------------------------|
 | id (interest id)  | default: `0` <br> deals: `1` <br> entertainment: `2` <br> news: `3`  |
