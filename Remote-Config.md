@@ -33,8 +33,8 @@ You will get insight on Firebase remote config to configure Firefox Lite feature
 | str_bottom_bar_items_v2              | [JSON](#str_bottom_bar_items_v2-str_menu_bottom_bar_items_v2_5-and-str_private_bottom_bar_items)       |
 | str_menu_bottom_bar_items_v2_5         | [JSON](#str_bottom_bar_items_v2-str_menu_bottom_bar_items_v2_5-and-str_private_bottom_bar_items)       |
 | str_private_bottom_bar_items      | [JSON](#str_bottom_bar_items_v2-str_menu_bottom_bar_items_v2_5-and-str_private_bottom_bar_items)       |
-| str_content_hub_items      | [JSON](#str_content_hub_items-str_content_hub_items_v2_5)       |
-| str_content_hub_items_v2_5      | [JSON](#str_content_hub_items-str_content_hub_items_v2_5)       |
+| str_content_hub_items      | [JSON](#str_content_hub_items)       |
+| str_content_hub_items_v2_5      | [JSON](#str_content_hub_items_v2_5)       |
 | bool_content_hub_item_text_enabled      | Boolean    |
 | str_top_sites_fixed_items      | [JSON](#str_top_sites_fixed_items-str_top_sites_fixed_items_v2_5)       |
 | str_top_sites_fixed_items_v2_5      | [JSON](#str_top_sites_fixed_items-str_top_sites_fixed_items_v2_5)       |
@@ -202,7 +202,7 @@ Sample Json:
 
 <br>
 
-#### `str_content_hub_items`, `str_content_hub_items_v2_5`
+#### `str_content_hub_items`
 Sample Json:
 ```javascript
 [
@@ -218,6 +218,63 @@ Sample Json:
 | variable | value options           |
 |----------|-------------------------|
 | type     |  Travel: `1` <br> Shopping: `2` <br> News: `3` <br> Games: `4` 
+
+<br>
+
+#### `str_content_hub_items_v2_5`
+Sample Json:
+```javascript
+[
+  {
+    "id": 0,
+    "items": [
+      {
+        "type": 1
+      },
+      {
+        "type": 2
+      },
+      {
+        "type": 3
+      },
+      {
+        "type": 4
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "items": [
+      {
+        "type": 2
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "items": [
+      {
+        "type": 4
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "items": [
+      {
+        "type": 3
+      }
+    ]
+  }
+]
+```
+
+*Item size can be [0-4]*
+
+| variable | value options           |
+|----------|-------------------------|
+| id (interest id)  | default: `0` <br> deals: `1` <br> entertainment: `2` <br> news: `3`  |
+| type     |  Travel: `1` <br> Shopping: `2` <br> News: `3` <br> Games: `4`  |
 
 <br>
 
