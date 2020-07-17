@@ -39,7 +39,8 @@ You will get insight on Firebase remote config to configure Firefox Lite feature
 | str_top_sites_fixed_items      | [JSON](#str_top_sites_fixed_items-str_top_sites_fixed_items_v2_5)       |
 | str_top_sites_fixed_items_v2_5      | [JSON](#str_top_sites_fixed_items-str_top_sites_fixed_items_v2_5)       |
 | str_top_sites_default_items      | [JSON](#str_top_sites_default_items-str_top_sites_default_items_v2_5)       |
-| str_top_sites_default_items_v2_5      | [JSON](#str_top_sites_default_items-str_top_sites_default_items_v2_5)       |
+| str_top_sites_default_items_v2_5      | [JSON](#str_top_sites_default_items-)       |
+| str_top_sites_default_items_v2_5      | [JSON](#str_top_sites_default_items_v2_5-)       |
 | str_logo_man_notification      | [JSON](#str_logo_man_notification-)       |
 | bool_msrp_enabled      | Boolean    |
 | str_apk_download_link      | URL        |
@@ -269,7 +270,7 @@ Sample Json:
 
 <br>
 
-#### `str_top_sites_default_items`, `str_top_sites_default_items_v2_5`
+#### `str_top_sites_default_items`
 Sample Json:
 ```javascript
 [
@@ -327,6 +328,146 @@ Sample Json:
     "title": "RemoteDefault",
     "favicon": "ic_ebay.png",
     "viewCount": 22
+  }
+]
+```
+
+*Item size needs to be [0-8]*
+
+| variable     | value options       | note |
+|--------------|---------------------|------|
+| id           | Integer(`-1,-2,-3,-4,-5,-6,-7,-8`) | no need to change |
+| url     | URL | |
+| title  | String | |
+| favicon       | String(`ic_amazon.png,ic_kkday.webp, etc...`) | optional |
+| viewCount         | Integer(`1000,995,990,985,28,26,24,22...`) | no need to change |
+
+<br>
+
+
+#### `str_top_sites_default_items_v2_5`
+Sample Json:
+```javascript
+[
+  {
+    "id": 0,
+    "sites": [
+      {
+        "id": -1,
+        "url": "https://m.youtube.com/",
+        "title": "RemoteDefault0",
+        "favicon": "",
+        "viewCount": 1000
+      },
+      {
+        "id": -2,
+        "url": "https://m.facebook.com/",
+        "title": "RemoteDefault0",
+        "favicon": "",
+        "viewCount": 995
+      },
+      {
+        "id": -3,
+        "url": "https://www.wikipedia.org/",
+        "title": "RemoteDefault0",
+        "favicon": "ic_wikipedia.png",
+        "viewCount": 990
+      },
+      {
+        "id": -4,
+        "url": "https://mobile.twitter.com",
+        "title": "RemoteDefault0",
+        "favicon": "ic_twitter.png",
+        "viewCount": 985
+      },
+      {
+        "id": -5,
+        "url": "https://www.instagram.com/",
+        "title": "RemoteDefault0",
+        "favicon": "ic_instagram.png",
+        "viewCount": 28
+      },
+      {
+        "id": -6,
+        "url": "https://www.reddit.com/",
+        "title": "RemoteDefault0",
+        "favicon": "ic_reddit.png",
+        "viewCount": 26
+      },
+      {
+        "id": -7,
+        "url": "https://www.linkedin.com/",
+        "title": "RemoteDefault0",
+        "favicon": "ic_linkedin.png",
+        "viewCount": 24  },
+      {
+        "id": -8,
+        "url": "https://www.ebay.com",
+        "title": "RemoteDefault0",
+        "favicon": "ic_ebay.png",
+        "viewCount": 22
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "sites": [
+      {
+        "id": -1,
+        "url": "https://m.youtube.com/",
+        "title": "RemoteDefault1",
+        "favicon": "",
+        "viewCount": 1000
+      },
+      {
+        "id": -2,
+        "url": "https://m.facebook.com/",
+        "title": "RemoteDefault1",
+        "favicon": "",
+        "viewCount": 995
+      },
+      {
+        "id": -3,
+        "url": "https://www.wikipedia.org/",
+        "title": "RemoteDefault1",
+        "favicon": "ic_wikipedia.png",
+        "viewCount": 990
+      },
+      {
+        "id": -4,
+        "url": "https://mobile.twitter.com",
+        "title": "RemoteDefault1",
+        "favicon": "ic_twitter.png",
+        "viewCount": 985
+      },
+      {
+        "id": -5,
+        "url": "https://www.instagram.com/",
+        "title": "RemoteDefault1",
+        "favicon": "ic_instagram.png",
+        "viewCount": 28
+      },
+      {
+        "id": -6,
+        "url": "https://www.reddit.com/",
+        "title": "RemoteDefault1",
+        "favicon": "ic_reddit.png",
+        "viewCount": 26
+      },
+      {
+        "id": -7,
+        "url": "https://www.linkedin.com/",
+        "title": "RemoteDefault1",
+        "favicon": "ic_linkedin.png",
+        "viewCount": 24  },
+      {
+        "id": -8,
+        "url": "https://www.ebay.com",
+        "title": "RemoteDefault1",
+        "favicon": "ic_ebay.png",
+        "viewCount": 22
+      }
+    ]
   }
 ]
 ```
