@@ -45,6 +45,8 @@ You will get insight on Firebase remote config to configure Firefox Lite feature
 | str_apk_download_link      | URL        |
 | str_set_default_browser_tutorial_images      | [JSON](#str_set_default_browser_tutorial_images-)       |
 | str_recommended_sites      | [JSON](#str_recommended_sites-)       |
+| enable_shopping_search      | Boolean       |
+| enable_shopping_search_v2_5      | [JSON](#enable_shopping_search_v2_5)       |
 
 # JSON Format
 
@@ -662,4 +664,39 @@ Sample Json:
 | title  | String | |
 | favicon       | String(`ic_amazon.png,ic_kkday.webp, etc...`) | optional |
 | viewCount         | Integer(`0`) | no need to change |
+
+
+<br>
+
+
+
+#### `enable_shopping_search_v2_5`
+Sample Json:
+```javascript
+[
+  {
+    "id": 0,
+    "is_enabled": false 
+  },
+  {
+    "id": 1,
+    "is_enabled": true 
+  },
+  {
+    "id": 2,
+    "is_enabled": false 
+  },
+  {
+    "id": 3,
+    "is_enabled": false 
+  }
+]
+```
+| variable     | value options       | note |
+|--------------|---------------------|------|
+| id (interest id)  | default: `0` <br> deals: `1` <br> entertainment: `2` <br> news: `3`  |   |
+| is_enabled     | true|false | |
+
+<br>
+
 
