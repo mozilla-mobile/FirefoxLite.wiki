@@ -1,4 +1,4 @@
-# Firefox Lite  (Post v2.5 Releases)
+# Firefox Lite  (Post-v2.5 Releases)
 ## Sprint 5-1
 | Begin | Beta  | Sprint backlog | Sprint Goals |
 | -------------  | ------------- | ------------- | ------------- | 
