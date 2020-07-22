@@ -529,7 +529,7 @@ Sample Json:
 | variable     | value options       | note |
 |--------------|---------------------|------|
 | id (interest id)  | default: `0` <br> deals: `1` <br> entertainment: `2` <br> news: `3`  |   |
-| id           | Integer(`-1,-2,-3,-4,-5,-6,-7,-8`) | no need to change |
+| id           | Sequential Integer | last used ID: `271`  |
 | url     | URL | |
 | title  | String | |
 | favicon       | String(`ic_amazon.png,ic_kkday.webp, etc...`) | optional |
@@ -659,7 +659,7 @@ Sample Json:
 | categoryId           | Integer(`1,2,3,4,5`) | no need to change |
 | categoryName  | String | |
 | sites  | JsonArray | |
-| id           | Integer(`-1001,-1002,-1003`) | no need to change |
+| id           | Sequential Integer | last used ID: `271` |
 | url     | URL | |
 | title  | String | |
 | favicon       | String(`ic_amazon.png,ic_kkday.webp, etc...`) | optional |
