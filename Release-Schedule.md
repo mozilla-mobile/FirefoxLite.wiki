@@ -2,7 +2,7 @@
 ## Sprint 5-1
 | Begin | Beta  | Sprint backlog | Sprint Goals |
 | -------------  | ------------- | ------------- | ------------- | 
-| Aug-3 | Aug-14  | [Sprint#5-1](https://github.com/mozilla-tw/FirefoxLite/milestone/) | | 
+| Aug-3 | Aug-14  | [Sprint#5-1](https://github.com/mozilla-tw/FirefoxLite/milestone/72) | | 
 
 ## Sprint 5-2
 | Begin | Beta  | Sprint backlog | Sprint Goals |
